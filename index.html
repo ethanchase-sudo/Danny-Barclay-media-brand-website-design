@@ -1,0 +1,1732 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Danny Barclay Media — Stories That Move People</title>
+<meta name="description" content="Danny Barclay Media — motocross media production, mental performance coaching, The Danny Barclay Podcast and Christian ministry.">
+<meta property="og:title" content="Danny Barclay Media">
+<meta property="og:description" content="Stories that move people. Performance that moves you. Media · Mental Performance · Podcast · Faith.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800;900&family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Danny Barclay","jobTitle":"Mental Coach and Videographer","brand":"Danny Barclay Media","sameAs":["https://www.instagram.com/dannybarclaymedia/","https://www.linkedin.com/in/-danny-barclay/","https://www.facebook.com/p/Danny-Barclay-Media-61552625183579/","https://www.tiktok.com/@dannybarclaymedia"]}</script>
+<style>
+/* ============ Danny Barclay Media — design system ============
+   Display: Big Shoulders Display (condensed, bold)
+   Body:    Instrument Sans
+   Accent:  Instrument Serif (reflective moments — ministry, quotes)
+   Palette: near-black charcoal, warm off-white, muted grey, burnt-orange accent
+*/
+:root{
+  --ink:#0d0c0b; --ink-2:#151412; --ink-3:#1d1b19; --line:rgba(242,238,232,.12); --line-2:rgba(242,238,232,.22);
+  --paper:#f2eee8; --paper-2:#e8e2d9; --mute:#9a958e; --mute-2:#6d6963;
+  --accent:oklch(0.64 0.17 42); --accent-2:oklch(0.72 0.14 52);
+  --display:'Big Shoulders Display', 'Oswald', sans-serif;
+  --sans:'Instrument Sans', system-ui, sans-serif;
+  --serif:'Instrument Serif', Georgia, serif;
+  --pad:clamp(20px,5vw,72px);
+  --max:1440px;
+  --ease:cubic-bezier(.2,.7,.1,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--ink);color:var(--paper);font-family:var(--sans);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+input,select,textarea{font:inherit;color:inherit}
+p{text-wrap:pretty}
+::selection{background:var(--accent);color:var(--ink)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+
+/* grain */
+body::after{content:"";position:fixed;inset:-50%;pointer-events:none;z-index:200;opacity:.06;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  animation:grain 1.2s steps(4) infinite}
+@keyframes grain{0%{transform:translate(0,0)}25%{transform:translate(-3%,2%)}50%{transform:translate(2%,-3%)}75%{transform:translate(-2%,-1%)}}
+
+/* ---------- type ---------- */
+.d{font-family:var(--display);font-weight:800;text-transform:uppercase;line-height:.88;letter-spacing:-.005em}
+.d-xxl{font-size:clamp(64px,11vw,188px)}
+.d-xl{font-size:clamp(52px,7.6vw,128px)}
+.d-l{font-size:clamp(40px,5vw,84px)}
+.d-m{font-size:clamp(30px,3.2vw,52px)}
+.d-s{font-size:clamp(22px,2vw,30px);line-height:1}
+.serif{font-family:var(--serif);font-weight:400;text-transform:none;letter-spacing:0}
+.it{font-style:italic}
+.eyebrow{font-size:12px;letter-spacing:.22em;text-transform:uppercase;font-weight:600;color:var(--mute);display:inline-flex;align-items:center;gap:12px}
+.eyebrow::before{content:"";width:28px;height:1px;background:var(--accent)}
+.eyebrow.plain::before{display:none}
+.lede{font-size:clamp(19px,1.6vw,24px);line-height:1.45;color:var(--paper);max-width:40ch}
+.body{color:#cfc9c1;max-width:60ch}
+.mute{color:var(--mute)}
+.acc{color:var(--accent)}
+.num{font-family:var(--display);font-weight:700;color:var(--accent);font-size:15px;letter-spacing:.08em}
+
+/* ---------- layout ---------- */
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
+.sec{padding:clamp(80px,11vw,160px) 0;position:relative}
+.sec-tight{padding:clamp(56px,7vw,96px) 0}
+.rule{height:1px;background:var(--line)}
+.grid-12{display:grid;grid-template-columns:repeat(12,1fr);gap:24px}
+.light{background:var(--paper);color:var(--ink)}
+.light .body{color:#3d3a36}.light .mute,.light .eyebrow{color:#7a746c}
+.light .rule{background:rgba(13,12,11,.14)}
+.warm{background:#ece5da;color:#1c1916}
+.warm .body{color:#4a443d}.warm .eyebrow{color:#7b7166}
+
+/* ---------- buttons ---------- */
+.btn{display:inline-flex;align-items:center;gap:14px;height:54px;padding:0 26px;font-weight:600;font-size:14px;letter-spacing:.12em;text-transform:uppercase;border:1px solid var(--line-2);transition:background .3s var(--ease),color .3s,border-color .3s,transform .3s var(--ease);white-space:nowrap}
+.btn .arr{display:inline-block;width:18px;height:1px;background:currentColor;position:relative;transition:width .3s var(--ease)}
+.btn .arr::after{content:"";position:absolute;right:0;top:-4px;width:8px;height:8px;border-top:1px solid currentColor;border-right:1px solid currentColor;transform:rotate(45deg);transform-origin:center}
+.btn:hover .arr{width:28px}
+.btn-acc{background:var(--accent);border-color:var(--accent);color:#120c08}
+.btn-acc:hover{background:var(--paper);border-color:var(--paper)}
+.btn-ghost:hover{background:var(--paper);color:var(--ink);border-color:var(--paper)}
+.light .btn-ghost,.warm .btn-ghost{border-color:rgba(13,12,11,.25)}
+.light .btn-ghost:hover,.warm .btn-ghost:hover{background:var(--ink);color:var(--paper)}
+.link{display:inline-flex;align-items:center;gap:10px;font-weight:600;font-size:13px;letter-spacing:.14em;text-transform:uppercase;border-bottom:1px solid currentColor;padding-bottom:4px;transition:color .2s,gap .3s var(--ease)}
+.link:hover{color:var(--accent);gap:16px}
+
+/* ---------- nav ---------- */
+.nav{position:fixed;top:0;left:0;right:0;z-index:100;transition:background .4s,backdrop-filter .4s,border-color .4s;border-bottom:1px solid transparent}
+.nav.solid{background:rgba(13,12,11,.82);backdrop-filter:blur(16px) saturate(1.2);-webkit-backdrop-filter:blur(16px);border-color:var(--line)}
+.nav-in{display:flex;align-items:center;gap:28px;height:78px;max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
+.logo{display:flex;align-items:center;gap:12px;flex-shrink:0}
+.logo-mark{width:38px;height:38px;border:1.5px solid var(--paper);display:grid;place-items:center;font-family:var(--display);font-weight:900;font-size:17px;letter-spacing:.02em;position:relative}
+.logo-mark::after{content:"";position:absolute;right:-4px;bottom:-4px;width:8px;height:8px;background:var(--accent)}
+.logo-t{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:17px;line-height:.95;letter-spacing:.04em}
+.logo-t small{display:block;font-size:11px;letter-spacing:.32em;color:var(--mute);font-weight:600}
+.nav-links{display:flex;gap:4px;margin-left:auto}
+.nav-links a{font-size:13px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;padding:8px 12px;color:#cfc9c1;position:relative;transition:color .2s}
+.nav-links a::after{content:"";position:absolute;left:12px;right:12px;bottom:2px;height:1px;background:var(--accent);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav-links a:hover{color:var(--paper)}
+.nav-links a.on{color:var(--paper)}.nav-links a.on::after{transform:scaleX(1)}
+.nav .btn{height:44px;padding:0 18px;font-size:12px}
+.cart-btn{position:relative;width:44px;height:44px;display:grid;place-items:center;border:1px solid var(--line-2)}
+.cart-btn svg{width:18px;height:18px}
+.cart-count{position:absolute;top:-6px;right:-6px;min-width:20px;height:20px;border-radius:10px;background:var(--accent);color:#120c08;font-size:11px;font-weight:700;display:grid;place-items:center;padding:0 5px;transform:scale(0);transition:transform .3s var(--ease)}
+.cart-count.show{transform:scale(1)}
+.burger{display:none;width:44px;height:44px;position:relative}
+.burger span{position:absolute;left:11px;right:11px;height:1.5px;background:var(--paper);transition:transform .35s var(--ease),top .35s var(--ease)}
+.burger span:nth-child(1){top:17px}.burger span:nth-child(2){top:26px}
+body.menu-open .burger span:nth-child(1){top:21px;transform:rotate(45deg)}
+body.menu-open .burger span:nth-child(2){top:21px;transform:rotate(-45deg)}
+.mnav{position:fixed;inset:0;z-index:90;background:var(--ink);padding:110px var(--pad) 40px;display:flex;flex-direction:column;gap:2px;clip-path:inset(0 0 100% 0);transition:clip-path .6s var(--ease)}
+body.menu-open .mnav{clip-path:inset(0 0 0 0)}
+.mnav a.ml{font-family:var(--display);font-weight:800;font-size:44px;text-transform:uppercase;line-height:1.1;display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--line);padding:6px 0}
+.mnav a.ml span{font-size:14px;color:var(--accent);letter-spacing:.1em}
+.mnav .btn{margin-top:28px;justify-content:center}
+@media (max-width:1180px){.nav-links{display:none}.burger{display:block}.nav .btn.wwd{display:none}.nav-r{margin-left:auto}}
+@media (min-width:1181px){.mnav{display:none}}
+.nav-r{display:flex;gap:10px;align-items:center}
+
+/* ---------- pages / routing ---------- */
+.page{display:none}
+.page.on{display:block;animation:pageIn .8s var(--ease)}
+@keyframes pageIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.curtain{position:fixed;inset:0;z-index:150;background:var(--ink);pointer-events:none;transform:translateY(100%)}
+.curtain.go{animation:curtain .9s var(--ease)}
+@keyframes curtain{0%{transform:translateY(100%)}45%,55%{transform:translateY(0)}100%{transform:translateY(-100%)}}
+.curtain::after{content:"DBM";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font-family:var(--display);font-weight:900;font-size:22px;letter-spacing:.4em;color:var(--accent)}
+
+/* reveal */
+.rv{transition:opacity 1s var(--ease),transform 1s var(--ease)}
+html.rv-ready .rv:not(.in){opacity:0;transform:translateY(28px)}
+.rv.in{opacity:1;transform:none}
+.rv.d1{transition-delay:.08s}.rv.d2{transition-delay:.16s}.rv.d3{transition-delay:.24s}.rv.d4{transition-delay:.32s}
+.img-rv{overflow:hidden}
+html.rv-ready .img-rv:not(.in) img{transform:scale(1.12)}
+.img-rv img{transition:transform 1.8s var(--ease)}
+.img-rv.in img{transform:scale(1)}
+
+/* ---------- media primitives ---------- */
+.cover{width:100%;height:100%;object-fit:cover}
+.ph{position:relative;background:repeating-linear-gradient(135deg,#1a1816 0 10px,#1f1d1a 10px 20px);display:grid;place-items:center;overflow:hidden}
+.ph span{font-family:ui-monospace,'SF Mono',Menlo,monospace;font-size:11px;letter-spacing:.08em;color:#8a847c;text-transform:uppercase;text-align:center;padding:10px;line-height:1.5}
+.light .ph,.warm .ph{background:repeating-linear-gradient(135deg,#ddd5ca 0 10px,#e4ddd2 10px 20px)}
+.light .ph span,.warm .ph span{color:#7b7166}
+.play{width:76px;height:76px;border-radius:50%;border:1px solid rgba(255,255,255,.55);display:grid;place-items:center;backdrop-filter:blur(6px);background:rgba(13,12,11,.25);transition:transform .4s var(--ease),background .3s}
+.play::after{content:"";margin-left:5px;border-left:16px solid var(--paper);border-top:10px solid transparent;border-bottom:10px solid transparent}
+.vid{position:relative;overflow:hidden;cursor:pointer;background:#000}
+.vid img{transition:transform 1.2s var(--ease),opacity .4s}
+.vid:hover img{transform:scale(1.05);opacity:.85}
+.vid:hover .play{transform:scale(1.1);background:var(--accent);border-color:var(--accent)}
+.vid .play{position:absolute;left:50%;top:50%;translate:-50% -50%}
+.vid-meta{position:absolute;left:0;right:0;bottom:0;padding:22px 24px;display:flex;justify-content:space-between;align-items:end;background:linear-gradient(transparent,rgba(0,0,0,.75));gap:16px}
+.tag{font-size:11px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;padding:6px 10px;border:1px solid var(--line-2);display:inline-block}
+.tag.acc{background:var(--accent);border-color:var(--accent);color:#120c08}
+image-slot{display:block}
+.ph>img.pimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.p-card:hover .ph>img.pimg,.prod:hover .ph>img.pimg{transform:scale(1.05)}
+.sh-feat .ov::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 35%,rgba(13,12,11,.8));pointer-events:none}
+.sh-feat .ov .lab{z-index:1;color:var(--paper)}
+.sh-feat .ov .lab .link{color:var(--paper)}
+
+/* ---------- forms ---------- */
+.form{display:grid;grid-template-columns:1fr 1fr;gap:26px 24px}
+.f{display:flex;flex-direction:column;gap:8px}
+.f.full{grid-column:1/-1}
+.f label{font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;color:var(--mute)}
+.f input,.f select,.f textarea{background:transparent;border:0;border-bottom:1px solid var(--line-2);padding:12px 0;font-size:18px;outline:none;border-radius:0;transition:border-color .2s}
+.f select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,currentColor 50%),linear-gradient(135deg,currentColor 50%,transparent 50%);background-position:calc(100% - 12px) 22px,calc(100% - 7px) 22px;background-size:5px 5px;background-repeat:no-repeat}
+.f select option{background:var(--ink-2);color:var(--paper)}
+.f textarea{resize:vertical;min-height:120px}
+.f input:focus,.f select:focus,.f textarea:focus{border-color:var(--accent)}
+.f input::placeholder,.f textarea::placeholder{color:#5f5b55}
+.light .f input,.light .f select,.light .f textarea,.warm .f input,.warm .f textarea,.warm .f select{border-color:rgba(13,12,11,.25)}
+.light .f input::placeholder,.warm .f input::placeholder,.light .f textarea::placeholder,.warm .f textarea::placeholder{color:#a39b90}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{padding:10px 16px;border:1px solid var(--line-2);font-size:13px;font-weight:500;letter-spacing:.04em;transition:all .25s}
+.chip:hover{border-color:var(--paper)}
+.chip.on{background:var(--paper);color:var(--ink);border-color:var(--paper)}
+.light .chip,.warm .chip{border-color:rgba(13,12,11,.22)}
+.light .chip.on,.warm .chip.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.form-ok{display:none;padding:40px 0}
+.form-done .form{display:none}.form-done .form-ok{display:block;animation:pageIn .6s var(--ease)}
+.note{font-size:13px;color:var(--mute-2)}
+.cms{display:inline-flex;gap:8px;align-items:center;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute-2);font-family:ui-monospace,Menlo,monospace}
+.cms::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--accent)}
+
+/* ---------- footer ---------- */
+.foot{border-top:1px solid var(--line);padding:80px 0 36px;background:var(--ink)}
+.foot-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1.3fr;gap:40px}
+.foot h4{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute);margin-bottom:18px;font-weight:600}
+.foot ul{list-style:none;display:grid;gap:10px}
+.foot li a{color:#cfc9c1;transition:color .2s}.foot li a:hover{color:var(--accent)}
+.news{display:flex;border-bottom:1px solid var(--line-2);margin-top:14px}
+.news input{flex:1;background:none;border:0;padding:14px 0;outline:none}
+.news button{font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;color:var(--accent)}
+.foot-b{display:flex;justify-content:space-between;gap:20px;margin-top:70px;padding-top:24px;border-top:1px solid var(--line);font-size:13px;color:var(--mute-2);flex-wrap:wrap}
+.foot-mega{font-family:var(--display);font-weight:900;text-transform:uppercase;font-size:clamp(60px,15.5vw,250px);line-height:.8;letter-spacing:-.01em;color:transparent;-webkit-text-stroke:1px rgba(242,238,232,.16);margin-top:60px;white-space:nowrap;overflow:hidden}
+.socials{display:flex;gap:10px;flex-wrap:wrap}
+.soc{height:44px;padding:0 16px;border:1px solid var(--line-2);display:inline-flex;align-items:center;font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;transition:all .25s}
+.soc:hover{background:var(--accent);border-color:var(--accent);color:#120c08}
+@media (max-width:900px){.foot-grid{grid-template-columns:1fr 1fr}.foot-grid>div:first-child{grid-column:1/-1}}
+
+/* ---------- overlays ---------- */
+.lb{position:fixed;inset:0;z-index:160;background:rgba(8,7,6,.96);display:none;align-items:center;justify-content:center}
+.lb.on{display:flex;animation:fade .4s}
+@keyframes fade{from{opacity:0}}
+.lb img{max-width:88vw;max-height:80vh;object-fit:contain;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.lb-x,.lb-p,.lb-n{position:absolute;width:52px;height:52px;border:1px solid var(--line-2);display:grid;place-items:center;font-size:20px;transition:all .2s;background:rgba(13,12,11,.4)}
+.lb-x:hover,.lb-p:hover,.lb-n:hover{background:var(--paper);color:var(--ink)}
+.lb-x{top:24px;right:24px}.lb-p{left:24px;top:50%}.lb-n{right:24px;top:50%}
+.lb-cap{position:absolute;bottom:26px;left:0;right:0;text-align:center;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.modal{position:fixed;inset:0;z-index:155;background:rgba(8,7,6,.7);backdrop-filter:blur(8px);display:none;overflow:auto}
+.modal.on{display:block;animation:fade .3s}
+.modal-in{max-width:1200px;margin:60px auto;background:var(--ink-2);border:1px solid var(--line);position:relative;animation:pageIn .6s var(--ease)}
+.modal .lb-x{top:18px;right:18px;z-index:3}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(460px,100vw);z-index:158;background:var(--ink-2);border-left:1px solid var(--line);transform:translateX(100%);transition:transform .55s var(--ease);display:flex;flex-direction:column}
+.drawer.on{transform:none}
+.scrim{position:fixed;inset:0;z-index:157;background:rgba(0,0,0,.55);opacity:0;pointer-events:none;transition:opacity .4s}
+.scrim.on{opacity:1;pointer-events:auto}
+.toast{position:fixed;left:50%;bottom:30px;z-index:170;transform:translate(-50%,140%);background:var(--paper);color:var(--ink);padding:14px 22px;font-weight:600;font-size:14px;transition:transform .5s var(--ease);display:flex;gap:12px;align-items:center}
+.toast.on{transform:translate(-50%,0)}
+.toast::before{content:"";width:8px;height:8px;background:var(--accent)}
+
+/* marquee */
+.marq{overflow:hidden;white-space:nowrap;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:22px 0}
+.marq-t{display:inline-flex;gap:48px;animation:marq 40s linear infinite;font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:clamp(28px,3vw,44px);align-items:center}
+.marq-t i{width:10px;height:10px;background:var(--accent);display:inline-block;transform:rotate(45deg)}
+@keyframes marq{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+
+</style>
+
+<meta name="ext-resource-dependency" content="im/hero-mud.jpg" data-resource-id="r_hero_mud_jpg" />
+<meta name="ext-resource-dependency" content="im/rider-mud.jpg" data-resource-id="r_rider_mud_jpg" />
+<meta name="ext-resource-dependency" content="im/mud-wide.jpg" data-resource-id="r_mud_wide_jpg" />
+<meta name="ext-resource-dependency" content="im/track-wide.jpg" data-resource-id="r_track_wide_jpg" />
+<meta name="ext-resource-dependency" content="im/rider-corner.jpg" data-resource-id="r_rider_corner_jpg" />
+<meta name="ext-resource-dependency" content="im/gloves.jpg" data-resource-id="r_gloves_jpg" />
+<meta name="ext-resource-dependency" content="im/helmet-close.jpg" data-resource-id="r_helmet_close_jpg" />
+<meta name="ext-resource-dependency" content="im/helmet-full.jpg" data-resource-id="r_helmet_full_jpg" />
+<meta name="ext-resource-dependency" content="im/rider-dirt.jpg" data-resource-id="r_rider_dirt_jpg" />
+<meta name="ext-resource-dependency" content="im/rider-jump.jpg" data-resource-id="r_rider_jump_jpg" />
+<meta name="ext-resource-dependency" content="im/night-jump.jpg" data-resource-id="r_night_jump_jpg" />
+<meta name="ext-resource-dependency" content="im/young-rider.jpg" data-resource-id="r_young_rider_jpg" />
+<meta name="ext-resource-dependency" content="im/p-book.jpg" data-resource-id="r_p_book_jpg" />
+<meta name="ext-resource-dependency" content="im/p-journal.jpg" data-resource-id="r_p_journal_jpg" />
+<meta name="ext-resource-dependency" content="im/p-tees.jpg" data-resource-id="r_p_tees_jpg" />
+<meta name="ext-resource-dependency" content="im/p-hoodie.jpg" data-resource-id="r_p_hoodie_jpg" />
+<meta name="ext-resource-dependency" content="im/p-apparel.jpg" data-resource-id="r_p_apparel_jpg" />
+<meta name="ext-resource-dependency" content="im/p-digital.jpg" data-resource-id="r_p_digital_jpg" />
+<meta name="ext-resource-dependency" content="im/filming-wide.jpg" data-resource-id="r_filming_wide_jpg" />
+<template id="__bundler_thumbnail" data-bg-color="#0d0c0b"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect width="100" height="100" fill="#0d0c0b"/><rect x="34" y="34" width="32" height="32" fill="none" stroke="#f2eee8" stroke-width="1.5"/><rect x="63" y="63" width="6" height="6" fill="#d9662b"/></svg></template>
+</head>
+<body>
+<header class="nav">
+  <div class="nav-in">
+    <a href="#home" class="logo" aria-label="Danny Barclay Media home"><span class="logo-mark">DB</span><span class="logo-t">Danny Barclay<small>Media</small></span></a>
+    <nav class="nav-links" aria-label="Primary"><a href="#home">Home</a><a href="#media">Media</a><a href="#coaching">Coaching</a><a href="#podcast">Podcast</a><a href="#shop">Shop</a><a href="#ministry">Ministry</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+    <div class="nav-r">
+      <button class="cart-btn" aria-label="Open cart"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 7h14l-1.2 12H6.2L5 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg><span class="cart-count">0</span></button>
+      <a href="#contact" class="btn btn-acc wwd">Work With Danny <i class="arr"></i></a>
+      <button class="burger" aria-label="Menu"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<div class="mnav"><a class="ml" href="#home">Home<span>01</span></a><a class="ml" href="#media">Media<span>02</span></a><a class="ml" href="#coaching">Coaching<span>03</span></a><a class="ml" href="#podcast">Podcast<span>04</span></a><a class="ml" href="#shop">Shop<span>05</span></a><a class="ml" href="#ministry">Ministry<span>06</span></a><a class="ml" href="#about">About<span>07</span></a><a class="ml" href="#contact">Contact<span>08</span></a><a href="#contact" class="btn btn-acc">Work With Danny <i class="arr"></i></a></div>
+
+<main class="page" data-page="home" data-screen-label="Page: home">
+<style>
+/* HOME */
+.hero{position:relative;height:100svh;min-height:720px;overflow:hidden;display:flex;align-items:flex-end}
+.hero-bg{position:absolute;inset:0}
+.hero-bg img{width:100%;height:100%;object-fit:cover;animation:kenburns 26s ease-in-out infinite alternate;transform-origin:60% 40%}
+@keyframes kenburns{from{transform:scale(1.04) translate(0,0)}to{transform:scale(1.16) translate(-2%,-1%)}}
+.hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,12,11,.55) 0%,rgba(13,12,11,.1) 30%,rgba(13,12,11,.35) 60%,rgba(13,12,11,.96) 100%),linear-gradient(90deg,rgba(13,12,11,.7),transparent 60%)}
+.hero-bars{position:absolute;inset:0;pointer-events:none}
+.hero-bars::before,.hero-bars::after{content:"";position:absolute;left:0;right:0;height:0;background:#000;animation:bars 1.6s var(--ease) .2s forwards}
+.hero-bars::before{top:0}.hero-bars::after{bottom:0}
+@keyframes bars{from{height:50%}to{height:0}}
+.hero-c{position:relative;width:100%;padding-bottom:clamp(40px,6vh,80px)}
+.hero h1{max-width:13ch}
+.hero h1 .ln{display:block;overflow:hidden}
+.hero h1 .ln>span{display:block;transform:translateY(105%);animation:up 1.2s var(--ease) forwards}
+.hero h1 .ln:nth-child(2)>span{animation-delay:.12s}.hero h1 .ln:nth-child(3)>span{animation-delay:.24s}.hero h1 .ln:nth-child(4)>span{animation-delay:.36s}
+@keyframes up{to{transform:none}}
+.hero-row{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-top:40px;flex-wrap:wrap;opacity:0;animation:fade2 1s var(--ease) .9s forwards}
+@keyframes fade2{to{opacity:1}}
+.pillars-line{display:flex;gap:0;font-family:var(--display);font-weight:700;text-transform:uppercase;font-size:clamp(18px,1.6vw,24px);letter-spacing:.06em;flex-wrap:wrap}
+.pillars-line span{padding-right:18px;margin-right:18px;border-right:1px solid var(--line-2)}
+.pillars-line span:last-child{border:0;color:var(--accent)}
+.hero-ctas{display:flex;gap:12px;flex-wrap:wrap}
+.hero-side{position:absolute;right:var(--pad);top:120px;text-align:right;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute);line-height:2;opacity:0;animation:fade2 1s 1.2s forwards}
+.hero-side b{color:var(--paper);font-weight:600}
+.rec{display:inline-flex;gap:8px;align-items:center}.rec::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--accent);animation:blink 1.4s infinite}
+@keyframes blink{50%{opacity:.2}}
+.scroll-cue{position:absolute;left:50%;bottom:22px;width:1px;height:48px;background:var(--line-2);overflow:hidden}
+.scroll-cue::after{content:"";position:absolute;left:0;top:-50%;width:1px;height:50%;background:var(--accent);animation:cue 2s infinite}
+@keyframes cue{to{top:100%}}
+@media(max-width:720px){.hero-side{display:none}.scroll-cue{display:none}}
+
+/* intro */
+.intro{display:grid;grid-template-columns:5fr 7fr;gap:clamp(40px,6vw,100px);align-items:center}
+.intro-port{position:relative;aspect-ratio:4/5}
+.intro-port image-slot{width:100%;height:100%}
+.intro-port .cap{position:absolute;left:-1px;bottom:-1px;background:var(--ink);padding:14px 18px 0 0;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--mute)}
+.intro-port::before{content:"";position:absolute;top:-14px;right:-14px;width:90px;height:90px;border-top:2px solid var(--accent);border-right:2px solid var(--accent);z-index:2}
+.cred{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}
+.intro-q{font-family:var(--serif);font-style:italic;font-size:clamp(24px,2.2vw,34px);line-height:1.25;color:var(--paper);border-top:1px solid var(--line);padding-top:28px;margin-top:36px;max-width:28ch}
+@media(max-width:900px){.intro{grid-template-columns:1fr}.intro-port{max-width:440px}}
+
+/* pillars */
+.pill-grid{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);margin-top:60px}
+.pill{position:relative;height:620px;overflow:hidden;border-right:1px solid var(--line);cursor:pointer;display:flex;flex-direction:column;justify-content:space-between;padding:28px}
+.pill:last-child{border-right:0}
+.pill-img{position:absolute;inset:0;opacity:0;transition:opacity .7s var(--ease)}
+.pill-img img{width:100%;height:100%;object-fit:cover;transform:scale(1.1);transition:transform 1.6s var(--ease);filter:grayscale(.3)}
+.pill-img::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 20%,rgba(13,12,11,.92))}
+.pill:hover .pill-img{opacity:1}.pill:hover .pill-img img{transform:scale(1)}
+.pill>*{position:relative;z-index:1}
+.pill h3{font-size:clamp(36px,3.4vw,56px)}
+.pill p{color:#cfc9c1;font-size:15px;max-height:0;opacity:0;overflow:hidden;transition:max-height .6s var(--ease),opacity .5s,margin .5s;margin-top:0}
+.pill:hover p{max-height:160px;opacity:1;margin-top:14px}
+.pill .go{margin-top:22px;width:48px;height:48px;border:1px solid var(--line-2);display:grid;place-items:center;transition:all .3s}
+.pill:hover .go{background:var(--accent);border-color:var(--accent);color:#120c08}
+.pill .big-n{font-family:var(--display);font-weight:900;font-size:120px;line-height:.8;color:transparent;-webkit-text-stroke:1px var(--line-2);transition:-webkit-text-stroke-color .3s}
+.pill:hover .big-n{-webkit-text-stroke-color:var(--accent)}
+@media(max-width:1000px){.pill-grid{grid-template-columns:1fr 1fr}.pill{height:440px;border-bottom:1px solid var(--line)}.pill p{max-height:none;opacity:1;margin-top:14px}.pill-img{opacity:.45}}
+@media(max-width:560px){.pill-grid{grid-template-columns:1fr}.pill{height:380px;border-right:0}}
+
+/* reel */
+.reel-head{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap;margin-bottom:50px}
+.reel{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:110px;gap:14px}
+.reel>*{overflow:hidden;position:relative}
+.reel img{width:100%;height:100%;object-fit:cover}
+.r1{grid-column:1/8;grid-row:span 5}
+.r2{grid-column:8/13;grid-row:span 3}
+.r3{grid-column:8/11;grid-row:span 2}
+.r4{grid-column:11/13;grid-row:span 2}
+.r5{grid-column:1/5;grid-row:span 3}
+.r6{grid-column:5/13;grid-row:span 3}
+.reel .lbx{cursor:zoom-in}
+.reel .lbx img{transition:transform 1.2s var(--ease),filter .5s}
+.reel .lbx:hover img{transform:scale(1.05)}
+@media(max-width:800px){.reel{grid-auto-rows:80px}.r1,.r2,.r6{grid-column:1/-1}.r3,.r5{grid-column:1/7}.r4{grid-column:7/13}.r5{grid-row:span 2}.r6{grid-row:span 3}}
+
+/* coaching feature */
+.coach-f{display:grid;grid-template-columns:1fr 1fr;min-height:760px}
+.coach-f .img{position:relative;overflow:hidden}
+.coach-f .img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.coach-f .txt{padding:clamp(48px,7vw,110px) var(--pad);display:flex;flex-direction:column;justify-content:center}
+.focus-list{list-style:none;margin:36px 0 44px;border-top:1px solid rgba(13,12,11,.14)}
+.focus-list li{display:flex;gap:18px;align-items:baseline;padding:16px 0;border-bottom:1px solid rgba(13,12,11,.14);font-size:19px;font-weight:500}
+.focus-list .num{min-width:28px}
+@media(max-width:900px){.coach-f{grid-template-columns:1fr}.coach-f .img{height:420px}}
+
+/* podcast */
+.pod-wrap{display:grid;grid-template-columns:4fr 8fr;gap:clamp(40px,5vw,80px)}
+.pod-art{aspect-ratio:1;position:relative;background:#0a0908;border:1px solid var(--line);overflow:hidden}
+.pod-art img{width:100%;height:100%;object-fit:cover;opacity:.55;filter:grayscale(1) contrast(1.1)}
+.pod-art .t{position:absolute;inset:0;padding:28px;display:flex;flex-direction:column;justify-content:space-between}
+.ep-row{display:grid;grid-template-columns:80px 1fr auto;gap:28px;align-items:center;padding:28px 0;border-bottom:1px solid var(--line);cursor:pointer;transition:padding .4s var(--ease)}
+.ep-row:first-child{border-top:1px solid var(--line)}
+.ep-row:hover{padding-left:14px}
+.ep-row .epn{font-family:var(--display);font-weight:900;font-size:56px;line-height:.8;color:transparent;-webkit-text-stroke:1px var(--mute-2);transition:all .3s}
+.ep-row:hover .epn{color:var(--accent);-webkit-text-stroke-color:var(--accent)}
+.ep-row h4{font-family:var(--display);font-weight:700;text-transform:uppercase;font-size:clamp(22px,2vw,30px);line-height:1}
+.ep-row .g{font-size:14px;color:var(--mute);margin-top:8px;letter-spacing:.04em}
+.ep-play{width:52px;height:52px;border-radius:50%;border:1px solid var(--line-2);display:grid;place-items:center;transition:all .3s}
+.ep-play::after{content:"";margin-left:3px;border-left:11px solid currentColor;border-top:7px solid transparent;border-bottom:7px solid transparent}
+.ep-row:hover .ep-play{background:var(--accent);border-color:var(--accent);color:#120c08}
+.listen{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}
+@media(max-width:900px){.pod-wrap{grid-template-columns:1fr}.pod-art{max-width:380px}.ep-row{grid-template-columns:56px 1fr auto;gap:16px}.ep-row .epn{font-size:40px}}
+
+/* products */
+.prod-strip{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:20px;margin-top:56px}
+.prod{cursor:pointer}
+.prod .ph{aspect-ratio:4/5;transition:transform .6s var(--ease)}
+.prod:first-child .ph{aspect-ratio:auto;height:calc(100% - 82px);min-height:420px}
+.prod:hover .ph{transform:translateY(-6px)}
+.prod-m{display:flex;justify-content:space-between;padding-top:18px;gap:16px;align-items:baseline}
+.prod-m h5{font-family:var(--display);font-weight:700;text-transform:uppercase;font-size:24px;line-height:1}
+@media(max-width:900px){.prod-strip{grid-template-columns:1fr 1fr}.prod:first-child{grid-column:1/-1}.prod:first-child .ph{height:auto;aspect-ratio:16/10;min-height:0}}
+
+/* ministry */
+.min-f{position:relative;min-height:90vh;display:flex;align-items:center;overflow:hidden}
+.min-f>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:sepia(.25) brightness(.55)}
+.min-f::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 30% 50%,rgba(13,12,11,.3),rgba(13,12,11,.88))}
+.min-f .wrap{position:relative;z-index:1;width:100%}
+.min-f blockquote{font-family:var(--serif);font-size:clamp(40px,5.4vw,92px);line-height:1.02;max-width:16ch;letter-spacing:-.01em}
+.min-f blockquote em{color:var(--accent-2)}
+
+/* partners */
+.partners{display:grid;grid-template-columns:repeat(6,1fr);border-left:1px solid var(--line);border-top:1px solid var(--line);margin-top:50px}
+.partners>div{aspect-ratio:3/2;border-right:1px solid var(--line);border-bottom:1px solid var(--line);display:grid;place-items:center;font-family:ui-monospace,Menlo,monospace;font-size:11px;letter-spacing:.1em;color:var(--mute-2);text-transform:uppercase;transition:background .3s}
+.partners>div:hover{background:var(--ink-2);color:var(--paper)}
+.partner-types{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:60px}
+.partner-types h5{font-family:var(--display);font-weight:700;text-transform:uppercase;font-size:24px;margin:12px 0 8px}
+.partner-types p{font-size:15px;color:var(--mute)}
+@media(max-width:900px){.partners{grid-template-columns:repeat(3,1fr)}.partner-types{grid-template-columns:1fr 1fr}}
+
+/* social */
+.ig{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin-top:44px}
+.ig a{aspect-ratio:1;overflow:hidden;position:relative}
+.ig img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease),filter .4s}
+.ig a::after{content:"View on Instagram";position:absolute;inset:0;display:grid;place-items:center;background:rgba(13,12,11,.6);font-size:11px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;opacity:0;transition:opacity .3s}
+.ig a:hover::after{opacity:1}.ig a:hover img{transform:scale(1.08)}
+@media(max-width:800px){.ig{grid-template-columns:repeat(3,1fr)}}
+
+/* final cta */
+.final{text-align:center;padding:clamp(100px,14vw,200px) 0;position:relative;overflow:hidden}
+.final h2 .serif{color:var(--accent)}
+.final-ctas{display:flex;justify-content:center;gap:12px;margin-top:48px;flex-wrap:wrap}
+</style>
+
+<!-- HERO -->
+<section class="hero" data-screen-label="01 Home Hero">
+  <div class="hero-bg"><img src="im/hero-mud.jpg" alt="Motocross riders battling through a muddy turn"></div>
+  <div class="hero-bars"></div>
+  <div class="hero-side">
+    <div class="rec">Danny Barclay Media</div>
+    <div>Motocross <b>·</b> Media <b>·</b> Mind <b>·</b> Faith</div>
+  </div>
+  <div class="hero-c wrap">
+    <h1 class="d d-xxl">
+      <span class="ln"><span>Stories that</span></span>
+      <span class="ln"><span>move people.</span></span>
+      <span class="ln"><span class="acc">Performance</span></span>
+      <span class="ln"><span>that moves you.</span></span>
+    </h1>
+    <div class="hero-row">
+      <div class="pillars-line"><span>Media</span><span>Mental Performance</span><span>Podcast</span><span>Faith</span></div>
+      <div class="hero-ctas">
+        <a href="#media" class="btn btn-acc">Explore Media Services <i class="arr"></i></a>
+        <a href="#contact" class="btn btn-ghost">Work With Danny <i class="arr"></i></a>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-cue"></div>
+</section>
+
+<!-- INTRO -->
+<section class="sec" data-screen-label="02 Home Intro">
+  <div class="wrap intro">
+    <div class="intro-port rv img-rv">
+      <img src="im/filming-tall.jpg" alt="Danny Barclay filming trackside at sunset" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">
+      <div class="cap">Danny Barclay</div>
+    </div>
+    <div>
+      <div class="eyebrow rv">Who Danny is</div>
+      <h2 class="d d-l rv d1" style="margin:22px 0 30px">A camera in one hand.<br><span class="mute">A coach's ear in the other.</span></h2>
+      <p class="lede rv d2">Danny Barclay is a clinically-trained mental coach and videographer helping motocross riders — mentally and spiritually — on and off the track.</p>
+      <p class="body rv d3" style="margin-top:20px">Danny Barclay Media brings those worlds together: cinematic storytelling for riders, teams and brands; mental performance coaching for athletes who want more than lap times; long-form conversations with the people behind the sport; and a faith that sits underneath all of it.</p>
+      <div class="cred rv d3"><span class="tag">MA</span><span class="tag">LCPA</span><span class="tag">IMHP</span><span class="tag acc">Mental Coach + Videographer</span></div>
+      <p class="intro-q rv d4">“Helping riders mentally &amp; spiritually — on and off the track.”</p>
+      <div class="rv d4" style="margin-top:32px"><a href="#about" class="link">Read Danny's story →</a></div>
+    </div>
+  </div>
+</section>
+
+<div class="marq"><div class="marq-t">
+  <span>Photography</span><i></i><span>Videography</span><i></i><span>Mental Performance</span><i></i><span>The Danny Barclay Podcast</span><i></i><span>Ministry</span><i></i><span>Arenacross</span><i></i>
+  <span>Photography</span><i></i><span>Videography</span><i></i><span>Mental Performance</span><i></i><span>The Danny Barclay Podcast</span><i></i><span>Ministry</span><i></i><span>Arenacross</span><i></i>
+</div></div>
+
+<!-- PILLARS -->
+<section class="sec" data-screen-label="03 Home Pillars" style="padding-bottom:0">
+  <div class="wrap">
+    <div class="eyebrow rv">Four pillars · One mission</div>
+    <h2 class="d d-xl rv d1" style="margin-top:22px;max-width:14ch">Everything Danny does starts with the rider.</h2>
+  </div>
+  <div class="pill-grid">
+    <a class="pill" href="#media">
+      <div class="pill-img"><img src="im/filming-tall.jpg" alt=""></div>
+      <div class="big-n">01</div>
+      <div><h3 class="d">Media<br>Production</h3><p>Photography, film and event coverage for athletes, teams, brands and businesses — built around story, not just highlights.</p><div class="go">→</div></div>
+    </a>
+    <a class="pill" href="#coaching">
+      <div class="pill-img"><img src="im/young-rider.jpg" alt=""></div>
+      <div class="big-n">02</div>
+      <div><h3 class="d">Mental<br>Performance</h3><p>Clinically-informed coaching on identity, confidence, pressure and resilience — for growth on and off the bike.</p><div class="go">→</div></div>
+    </a>
+    <a class="pill" href="#podcast">
+      <div class="pill-img"><img src="im/mic.jpg" alt=""></div>
+      <div class="big-n">03</div>
+      <div><h3 class="d">The<br>Podcast</h3><p>Long-form conversations about motocross performance, rider development, Arenacross and the people behind the sport.</p><div class="go">→</div></div>
+    </a>
+    <a class="pill" href="#ministry">
+      <div class="pill-img"><img src="im/bible-lamp.jpg" alt=""></div>
+      <div class="big-n">04</div>
+      <div><h3 class="d">Ministry</h3><p>Faith, devotionals and real community in the paddock — showing up for riders and families beyond race day.</p><div class="go">→</div></div>
+    </a>
+  </div>
+</section>
+
+<!-- REEL -->
+<section class="sec" data-screen-label="04 Home Portfolio">
+  <div class="wrap">
+    <div class="reel-head">
+      <div><div class="eyebrow rv">Selected work</div><h2 class="d d-xl rv d1" style="margin-top:22px">The Reel</h2></div>
+      <p class="body rv d2" style="max-width:38ch">From gate drop to the quiet moments in the pits. <span class="mute">Placeholder imagery shown — swap for Danny's own work via the CMS.</span></p>
+    </div>
+    <div class="reel">
+      <div class="r1 vid rv img-rv" data-video="Featured Film — Race Day"><img src="im/track-wide.jpg" alt="Riders racing on a dirt track"><div class="play"></div><div class="vid-meta"><div><div class="tag acc">Film</div><div class="d d-s" style="margin-top:10px">Featured race-day film</div></div><span class="mute" style="font-size:13px">Video placeholder</span></div></div>
+      <div class="r2 lbx rv img-rv d1"><img src="im/night-jump.jpg" alt="Rider jumping at night under lights"></div>
+      <div class="r3 lbx rv img-rv d2"><img src="im/helmet-close.jpg" alt="Close-up of a rider's helmet"></div>
+      <div class="r4 lbx rv img-rv d3"><img src="im/rider-jump.jpg" alt="Rider mid-air"></div>
+      <div class="r5 lbx rv img-rv"><img src="im/gloves.jpg" alt="Rider gloves and gear"></div>
+      <div class="r6 vid rv img-rv d1" data-video="Athlete Story"><img src="im/mud-wide.jpg" alt="Rider throwing mud"><div class="play"></div><div class="vid-meta"><div><div class="tag">Athlete story</div></div></div></div>
+    </div>
+    <div style="margin-top:44px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center">
+      <span class="cms">Portfolio managed in CMS</span>
+      <a href="#media" class="btn btn-ghost">View full portfolio <i class="arr"></i></a>
+    </div>
+  </div>
+</section>
+
+<!-- COACHING -->
+<section class="coach-f light" data-screen-label="05 Home Coaching">
+  <div class="img img-rv rv"><img src="im/helmet-full.jpg" alt="Rider in full-face helmet, focused"></div>
+  <div class="txt">
+    <div class="eyebrow rv">Mental Performance Coaching</div>
+    <h2 class="d d-l rv d1" style="margin:22px 0 24px">Train the part of you<br>the stopwatch can't see.</h2>
+    <p class="body rv d2" style="font-size:18px">Riders spend years building fitness and bike skill. Danny works on what's underneath — who you are when the gate drops, how you carry pressure, and who you are when the racing stops.</p>
+    <ul class="focus-list rv d3">
+      <li><span class="num">01</span>Athlete identity &amp; confidence</li>
+      <li><span class="num">02</span>Managing performance pressure</li>
+      <li><span class="num">03</span>Mental preparation &amp; mindset</li>
+      <li><span class="num">04</span>Resilience &amp; growth beyond competition</li>
+    </ul>
+    <div class="rv d4" style="display:flex;gap:12px;flex-wrap:wrap">
+      <a href="#coaching" class="btn btn-ghost">Explore Coaching <i class="arr"></i></a>
+      <a href="#coaching/inquire" class="link" style="align-self:center;margin-left:10px">Inquire about sessions</a>
+    </div>
+  </div>
+</section>
+
+<!-- PODCAST -->
+<section class="sec" data-screen-label="06 Home Podcast">
+  <div class="wrap pod-wrap">
+    <div>
+      <div class="pod-art rv img-rv">
+        <img src="im/mic.jpg" alt="">
+        <div class="t">
+          <div class="eyebrow plain" style="color:var(--paper)">Now streaming</div>
+          <div class="d" style="font-size:clamp(44px,4.4vw,72px)">The<br>Danny<br>Barclay<br><span class="acc">Podcast</span></div>
+        </div>
+      </div>
+      <div class="listen rv d1">
+        <a class="soc" href="https://podcasts.apple.com/us/search?term=the%20danny%20barclay%20podcast" target="_blank" rel="noopener">Apple</a>
+        <a class="soc" href="https://open.spotify.com/episode/5Yb7b30bm45dNpWcWQx6AU" target="_blank" rel="noopener">Spotify</a>
+        <a class="soc" href="https://music.amazon.com/search/the%20danny%20barclay%20podcast" target="_blank" rel="noopener">Amazon</a>
+      </div>
+    </div>
+    <div>
+      <div class="eyebrow rv">Latest episodes</div>
+      <h2 class="d d-l rv d1" style="margin:22px 0 40px">The people behind the sport.</h2>
+      <div class="rv d2">
+        <div class="ep-row" data-ep="3"><div class="epn">03</div><div><h4>Building the Future of Arenacross</h4><div class="g">w/ Bobby Snyder · Partzilla Arenacross</div></div><div class="ep-play"></div></div>
+        <div class="ep-row" data-ep="2"><div class="epn">02</div><div><h4>Inside the Mind of a 14-Year-Old 2X Loretta Lynn's Champion</h4><div class="g">w/ Mason Murdy</div></div><div class="ep-play"></div></div>
+        <div class="ep-row" data-ep="1"><div class="epn">01</div><div><h4>The Physical Side of Motocross Nobody Talks About</h4><div class="g">w/ Drew Whitehead</div></div><div class="ep-play"></div></div>
+      </div>
+      <div class="rv d3" style="margin-top:36px"><a href="#podcast" class="link">All episodes →</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section class="sec warm" data-screen-label="07 Home Shop">
+  <div class="wrap">
+    <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap">
+      <div><div class="eyebrow rv">The Shop</div><h2 class="d d-xl rv d1" style="margin-top:22px">Tools for the<br>whole rider.</h2></div>
+      <a href="#shop" class="btn btn-ghost rv d2">Visit the shop <i class="arr"></i></a>
+    </div>
+    <div class="prod-strip">
+      <a class="prod rv" href="#shop"><div class="ph"><img class="pimg" src="im/p-book.jpg" alt="Book"></div><div class="prod-m"><h5>Books</h5><span class="note">Coming soon</span></div></a>
+      <a class="prod rv d1" href="#shop"><div class="ph"><img class="pimg" src="im/p-journal.jpg" alt="Mental performance journal"></div><div class="prod-m"><h5>Journals</h5><span class="note">Coming soon</span></div></a>
+      <a class="prod rv d2" href="#shop"><div class="ph"><img class="pimg" src="im/p-tees.jpg" alt="DBM apparel"></div><div class="prod-m"><h5>Apparel</h5><span class="note">Coming soon</span></div></a>
+    </div>
+  </div>
+</section>
+
+<!-- MINISTRY -->
+<section class="min-f" data-screen-label="08 Home Ministry">
+  <img src="im/bible-lamp.jpg" alt="Open Bible on a desk lit by lamp light">
+  <div class="wrap">
+    <div class="eyebrow rv" style="color:#d8cfc3">Ministry</div>
+    <blockquote class="rv d1" style="margin:28px 0 30px">The race ends. <em>The rider</em> doesn't.</blockquote>
+    <p class="lede rv d2" style="color:#d8cfc3">Faith is the foundation of Danny Barclay Media — devotionals, speaking and showing up for the motocross community as people, not just competitors.</p>
+    <div class="rv d3" style="margin-top:36px"><a href="#ministry" class="btn btn-ghost">Explore the ministry <i class="arr"></i></a></div>
+  </div>
+</section>
+
+<!-- PARTNERS -->
+<section class="sec" data-screen-label="09 Home Partners">
+  <div class="wrap">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end" class="pt-head">
+      <div><div class="eyebrow rv">Partnerships &amp; Collaborations</div><h2 class="d d-l rv d1" style="margin-top:22px">Built with the<br>people who build the sport.</h2></div>
+      <p class="body rv d2">Brands, teams, athletes and businesses who want their story told with care — and an audience that trusts the storyteller.</p>
+    </div>
+    <div class="partners rv d2">
+      <div>Partner logo</div><div>Partner logo</div><div>Partner logo</div><div>Partner logo</div><div>Partner logo</div><div>Partner logo</div>
+    </div>
+    <div class="partner-types">
+      <div class="rv"><span class="num">01</span><h5>Brands</h5><p>Product stories, campaigns and ongoing content.</p></div>
+      <div class="rv d1"><span class="num">02</span><h5>Teams</h5><p>Season-long media and rider content.</p></div>
+      <div class="rv d2"><span class="num">03</span><h5>Athletes</h5><p>Personal brand media and mental performance.</p></div>
+      <div class="rv d3"><span class="num">04</span><h5>Businesses</h5><p>Commercial and event media beyond the track.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- SOCIAL -->
+<section class="sec-tight" data-screen-label="10 Home Social" style="border-top:1px solid var(--line)">
+  <div class="wrap">
+    <div style="display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:24px">
+      <div><div class="eyebrow rv">Follow along</div><h2 class="d d-l rv d1" style="margin-top:18px">@dannybarclaymedia</h2></div>
+      <div class="socials rv d2">
+        <a class="soc" href="https://www.instagram.com/dannybarclaymedia/" target="_blank" rel="noopener">Instagram</a>
+        <a class="soc" href="https://www.tiktok.com/@dannybarclaymedia" target="_blank" rel="noopener">TikTok</a>
+        <a class="soc" href="https://www.facebook.com/p/Danny-Barclay-Media-61552625183579/" target="_blank" rel="noopener">Facebook</a>
+        <a class="soc" href="https://www.linkedin.com/in/-danny-barclay/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+    <div class="ig">
+      <a href="https://www.instagram.com/dannybarclaymedia/" target="_blank" rel="noopener"><img src="im/rider-corner.jpg" alt=""></a>
+      <a href="https://www.instagram.com/dannybarclaymedia/" target="_blank" rel="noopener"><img src="im/studio.jpg" alt=""></a>
+      <a href="https://www.instagram.com/dannybarclaymedia/" target="_blank" rel="noopener"><img src="im/rider-mud.jpg" alt=""></a>
+      <a href="https://www.instagram.com/dannybarclaymedia/" target="_blank" rel="noopener"><img src="im/filming-wide.jpg" alt=""></a>
+      <a href="https://www.instagram.com/dannybarclaymedia/" target="_blank" rel="noopener"><img src="im/rider-dirt.jpg" alt=""></a>
+      <a href="https://www.instagram.com/dannybarclaymedia/" target="_blank" rel="noopener"><img src="im/sunset-jump.jpg" alt=""></a>
+    </div>
+    <p class="note" style="margin-top:14px">Live Instagram feed integration — placeholder tiles shown.</p>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final" data-screen-label="11 Home CTA">
+  <div class="wrap">
+    <div class="eyebrow rv" style="justify-content:center">Start a conversation</div>
+    <h2 class="d d-xxl rv d1" style="margin-top:28px">Let's tell<br><span class="serif it">your</span> story.</h2>
+    <div class="final-ctas rv d2">
+      <a href="#contact" class="btn btn-acc">Work With Danny <i class="arr"></i></a>
+      <a href="#coaching/inquire" class="btn btn-ghost">Book a coaching call <i class="arr"></i></a>
+    </div>
+  </div>
+</section>
+<style>@media(max-width:800px){.pt-head{grid-template-columns:1fr!important}}</style>
+
+</main>
+<main class="page" data-page="media" data-screen-label="Page: media">
+<style>
+.ph-hero{position:relative;min-height:88vh;display:flex;align-items:flex-end;overflow:hidden;padding:160px 0 70px}
+.ph-hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ph-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,12,11,.5),rgba(13,12,11,.2) 40%,rgba(13,12,11,.95))}
+.ph-hero .wrap{position:relative;z-index:1;width:100%}
+.crumb{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--mute);display:flex;gap:10px;margin-bottom:24px}
+.crumb b{color:var(--accent);font-weight:600}
+.svc-list{border-top:1px solid var(--line)}
+.svc{display:grid;grid-template-columns:80px 1.2fr 2fr 220px;gap:30px;align-items:center;padding:30px 0;border-bottom:1px solid var(--line);position:relative;transition:background .4s}
+.svc h3{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:clamp(26px,2.6vw,40px);line-height:.95;transition:color .3s,transform .4s var(--ease)}
+.svc p{color:var(--mute);font-size:15px}
+.svc .thumb{height:120px;overflow:hidden;opacity:0;transform:scale(.92);transition:all .5s var(--ease)}
+.svc .thumb img{width:100%;height:100%;object-fit:cover}
+.svc:hover h3{color:var(--accent);transform:translateX(8px)}
+.svc:hover .thumb{opacity:1;transform:none}
+@media(max-width:900px){.svc{grid-template-columns:50px 1fr}.svc p{grid-column:2}.svc .thumb{display:none}}
+
+.big-vid{display:grid;grid-template-columns:2fr 1fr;gap:14px}
+.big-vid .vid{aspect-ratio:16/9}
+.big-vid .side{display:grid;gap:14px}
+.big-vid .side .vid{aspect-ratio:auto}
+.big-vid img{width:100%;height:100%;object-fit:cover}
+@media(max-width:900px){.big-vid{grid-template-columns:1fr}.big-vid .side{grid-template-columns:1fr 1fr}.big-vid .side .vid{aspect-ratio:16/10}}
+
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:40px 0 34px}
+.masonry{columns:3 320px;column-gap:14px}
+.m-item{break-inside:avoid;margin-bottom:14px;position:relative;overflow:hidden;cursor:zoom-in;transition:opacity .4s,transform .4s var(--ease)}
+.m-item img{width:100%;transition:transform 1.2s var(--ease)}
+.m-item .ph{width:100%}
+.m-item:hover img{transform:scale(1.05)}
+.m-item .m-cap{position:absolute;left:0;right:0;bottom:0;padding:18px;background:linear-gradient(transparent,rgba(0,0,0,.8));display:flex;justify-content:space-between;align-items:end;opacity:0;transform:translateY(10px);transition:all .4s var(--ease)}
+.m-item:hover .m-cap{opacity:1;transform:none}
+.m-item.hide{display:none}
+.m-item.proj{cursor:pointer}
+.m-item.proj::before{content:"Case study";position:absolute;top:14px;left:14px;z-index:2;font-size:10px;letter-spacing:.18em;text-transform:uppercase;font-weight:700;background:var(--accent);color:#120c08;padding:6px 9px}
+
+.process{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid rgba(13,12,11,.14)}
+.process>div{padding:34px 28px 10px 0;border-right:1px solid rgba(13,12,11,.14);margin-right:28px}
+.process>div:last-child{border:0}
+.process h4{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:32px;margin:16px 0 10px}
+@media(max-width:900px){.process{grid-template-columns:1fr 1fr}.process>div{border:0}}
+
+.inq{display:grid;grid-template-columns:5fr 7fr;gap:clamp(40px,6vw,100px)}
+@media(max-width:900px){.inq{grid-template-columns:1fr}.form{grid-template-columns:1fr}}
+/* project modal */
+.proj-hero{aspect-ratio:21/9;position:relative;overflow:hidden}
+.proj-hero img{width:100%;height:100%;object-fit:cover}
+.proj-body{padding:clamp(28px,4vw,60px);display:grid;grid-template-columns:1fr 2fr;gap:50px}
+.proj-meta dl{display:grid;gap:18px}
+.proj-meta dt{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute)}
+.proj-meta dd{font-size:16px;margin-top:4px}
+.proj-gal{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:30px}
+.proj-gal img{aspect-ratio:4/3;object-fit:cover;width:100%}
+@media(max-width:800px){.proj-body{grid-template-columns:1fr}}
+</style>
+
+<section class="ph-hero" data-screen-label="Media Hero">
+  <img src="im/track-wide.jpg" alt="Riders on a dirt track">
+  <div class="wrap">
+    <div class="crumb">Danny Barclay Media <b>/</b> Media Services</div>
+    <h1 class="d d-xxl rv">Every rider<br>has a <span class="serif it acc">story.</span></h1>
+    <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap;margin-top:34px">
+      <p class="lede rv d1">Photography, film and content for athletes, teams, brands and businesses — shot by someone who understands the sport from the inside.</p>
+      <a href="#media/inquire" class="btn btn-acc rv d2">Let's Tell Your Story <i class="arr"></i></a>
+    </div>
+  </div>
+</section>
+
+<section class="sec" data-screen-label="Media Services">
+  <div class="wrap">
+    <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap;margin-bottom:50px">
+      <div><div class="eyebrow rv">Services</div><h2 class="d d-xl rv d1" style="margin-top:22px">What we make</h2></div>
+      <p class="body rv d2" style="max-width:36ch">Single-day shoots to full-season partnerships.</p>
+    </div>
+    <div class="svc-list">
+      <div class="svc rv"><span class="num">01</span><h3>Professional Photography</h3><p>Race-day action, portraits, product and paddock — editorial-grade stills.</p><div class="thumb"><img src="im/rider-jump.jpg" alt=""></div></div>
+      <div class="svc rv"><span class="num">02</span><h3>Videography &amp; Event Coverage</h3><p>Cinematic films, recaps and live-event coverage from gate drop to podium.</p><div class="thumb"><img src="im/filming-wide.jpg" alt=""></div></div>
+      <div class="svc rv"><span class="num">03</span><h3>Athlete &amp; Team Media</h3><p>Rider profiles, season stories and team content that builds a following.</p><div class="thumb"><img src="im/helmet-close.jpg" alt=""></div></div>
+      <div class="svc rv"><span class="num">04</span><h3>Brand Storytelling</h3><p>Documentary-style brand films that show the people and purpose behind the product.</p><div class="thumb"><img src="im/gloves.jpg" alt=""></div></div>
+      <div class="svc rv"><span class="num">05</span><h3>Social Content Creation</h3><p>Vertical-first edits, reels and photo sets built for Instagram, TikTok and YouTube.</p><div class="thumb"><img src="im/night-jump.jpg" alt=""></div></div>
+      <div class="svc rv"><span class="num">06</span><h3>Business &amp; Commercial Media</h3><p>Commercial shoots, promos and event media for businesses on and off the track.</p><div class="thumb"><img src="im/studio.jpg" alt=""></div></div>
+      <div class="svc rv"><span class="num">07</span><h3>Ongoing Content Partnerships</h3><p>A monthly or seasonal retainer — a consistent creative partner, not a one-off vendor.</p><div class="thumb"><img src="im/mud-wide.jpg" alt=""></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec-tight" data-screen-label="Media Films" style="background:#000">
+  <div class="wrap">
+    <div class="eyebrow rv" style="margin-bottom:30px">Films</div>
+    <div class="big-vid">
+      <div class="vid rv img-rv" data-video="Showreel"><img src="im/mud-bike.jpg" alt=""><div class="play"></div><div class="vid-meta"><div><div class="tag acc">Showreel</div><div class="d d-m" style="margin-top:12px">Danny Barclay Media — Reel</div></div><span class="mute" style="font-size:13px">Video placeholder</span></div></div>
+      <div class="side">
+        <div class="vid rv img-rv d1" data-video="Event Coverage"><img src="im/night-jump.jpg" alt=""><div class="play" style="width:56px;height:56px"></div><div class="vid-meta"><div class="tag">Event coverage</div></div></div>
+        <div class="vid rv img-rv d2" data-video="Rider Profile"><img src="im/rider-corner.jpg" alt=""><div class="play" style="width:56px;height:56px"></div><div class="vid-meta"><div class="tag">Rider profile</div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" data-screen-label="Media Portfolio">
+  <div class="wrap">
+    <div class="eyebrow rv">Portfolio</div>
+    <h2 class="d d-xl rv d1" style="margin-top:22px">The Archive</h2>
+    <div class="filters chips" id="pf-filters">
+      <button class="chip on" data-f="all">All</button>
+      <button class="chip" data-f="race">Race Day</button>
+      <button class="chip" data-f="athlete">Athletes</button>
+      <button class="chip" data-f="brand">Brand</button>
+      <button class="chip" data-f="bts">Behind the Scenes</button>
+    </div>
+    <div class="masonry" id="pf-grid">
+      <div class="m-item proj" data-c="race" data-proj="0"><img src="im/hero-mud.jpg" alt="Race battle in the mud"><div class="m-cap"><span class="d d-s">Mud Season</span><span class="tag">Race Day</span></div></div>
+      <div class="m-item" data-c="athlete"><img src="im/young-rider.jpg" alt="Young rider portrait"><div class="m-cap"><span class="d d-s">Next Generation</span><span class="tag">Athletes</span></div></div>
+      <div class="m-item" data-c="race"><img src="im/night-jump.jpg" alt="Night jump"><div class="m-cap"><span class="d d-s">Under the Lights</span><span class="tag">Race Day</span></div></div>
+      <div class="m-item proj" data-c="brand" data-proj="1"><img src="im/gloves.jpg" alt="Gloves detail"><div class="m-cap"><span class="d d-s">Gear Story</span><span class="tag">Brand</span></div></div>
+      <div class="m-item" data-c="bts"><img src="im/filming-tall.jpg" alt="Filming at sunset"><div class="m-cap"><span class="d d-s">Golden Hour</span><span class="tag">BTS</span></div></div>
+      <div class="m-item" data-c="race"><img src="im/rider-jump.jpg" alt="Rider jumping"><div class="m-cap"><span class="d d-s">Airtime</span><span class="tag">Race Day</span></div></div>
+      <div class="m-item" data-c="athlete"><img src="im/helmet-full.jpg" alt="Helmet"><div class="m-cap"><span class="d d-s">Focus</span><span class="tag">Athletes</span></div></div>
+      <div class="m-item" data-c="race"><img src="im/rider-mud.jpg" alt="Rider in mud"><div class="m-cap"><span class="d d-s">Grit</span><span class="tag">Race Day</span></div></div>
+      <div class="m-item" data-c="bts"><img src="im/studio.jpg" alt="Studio"><div class="m-cap"><span class="d d-s">In Studio</span><span class="tag">BTS</span></div></div>
+      <div class="m-item" data-c="athlete"><img src="im/rider-dirt.jpg" alt="Rider"><div class="m-cap"><span class="d d-s">Practice Day</span><span class="tag">Athletes</span></div></div>
+      <div class="m-item" data-c="brand"><img src="im/helmet-close.jpg" alt="Helmet close"><div class="m-cap"><span class="d d-s">Detail</span><span class="tag">Brand</span></div></div>
+      <div class="m-item" data-c="race"><img src="im/rider-corner.jpg" alt="Rider cornering"><div class="m-cap"><span class="d d-s">The Line</span><span class="tag">Race Day</span></div></div>
+    </div>
+    <p class="note" style="margin-top:20px">Stock placeholders — replace with Danny's portfolio. Click any image for full-screen view; tagged items open a project layout.</p>
+  </div>
+</section>
+
+<section class="sec light" data-screen-label="Media Process">
+  <div class="wrap">
+    <div class="eyebrow rv">How it works</div>
+    <h2 class="d d-l rv d1" style="margin:22px 0 50px">From conversation<br>to final cut.</h2>
+    <div class="process">
+      <div class="rv"><span class="num">01</span><h4>Listen</h4><p class="body">We start with who you are and what you want people to feel.</p></div>
+      <div class="rv d1"><span class="num">02</span><h4>Plan</h4><p class="body">Shot list, schedule and deliverables mapped to your goals.</p></div>
+      <div class="rv d2"><span class="num">03</span><h4>Capture</h4><p class="body">On the track, in the shop, wherever the story lives.</p></div>
+      <div class="rv d3"><span class="num">04</span><h4>Deliver</h4><p class="body">Edited, graded and formatted for every platform you need.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="media-inquire" data-screen-label="Media Inquiry">
+  <div class="wrap inq">
+    <div>
+      <div class="eyebrow rv">Project inquiry</div>
+      <h2 class="d d-xl rv d1" style="margin:22px 0 26px">Let's tell<br>your story.</h2>
+      <p class="body rv d2">Tell Danny about your project. Every inquiry gets a personal response.</p>
+    </div>
+    <div class="form-box">
+      <form class="form" data-form>
+        <div class="f full"><label>What do you need?</label>
+          <div class="chips" data-multi>
+            <button type="button" class="chip">Photography</button><button type="button" class="chip">Video</button><button type="button" class="chip">Event coverage</button><button type="button" class="chip">Social content</button><button type="button" class="chip">Brand film</button><button type="button" class="chip">Ongoing partnership</button>
+          </div></div>
+        <div class="f"><label for="mi-n">Name</label><input id="mi-n" required placeholder="Your name"></div>
+        <div class="f"><label for="mi-e">Email</label><input id="mi-e" type="email" required placeholder="you@email.com"></div>
+        <div class="f"><label for="mi-o">Organization / Team</label><input id="mi-o" placeholder="Optional"></div>
+        <div class="f"><label for="mi-d">Event or shoot date</label><input id="mi-d" placeholder="Date or season"></div>
+        <div class="f full"><label for="mi-m">Tell us the story</label><textarea id="mi-m" placeholder="Who, what, where — and what you want people to feel."></textarea></div>
+        <div class="f full" style="flex-direction:row;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap"><span class="note">Secured form · response within a few business days</span><button class="btn btn-acc" type="submit">Send inquiry <i class="arr"></i></button></div>
+      </form>
+      <div class="form-ok"><div class="d d-l acc">Received.</div><p class="lede" style="margin-top:16px">Thanks — Danny will be in touch personally.</p></div>
+    </div>
+  </div>
+</section>
+
+</main>
+<main class="page" data-page="coaching" data-screen-label="Page: coaching">
+<style>
+.co-hero{min-height:100vh;display:grid;grid-template-columns:1fr 1fr;background:var(--paper);color:var(--ink)}
+.co-hero .l{padding:170px var(--pad) 70px;display:flex;flex-direction:column;justify-content:space-between;gap:40px}
+.co-hero .r{position:relative;overflow:hidden}
+.co-hero .r img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.co-hero .crumb{color:#7a746c}
+.co-hero .r .badge{position:absolute;left:30px;bottom:30px;background:var(--ink);color:var(--paper);padding:20px 24px;max-width:300px}
+@media(max-width:900px){.co-hero{grid-template-columns:1fr}.co-hero .r{height:460px}}
+.phil{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,6vw,100px);align-items:start}
+.phil .big{font-family:var(--serif);font-size:clamp(30px,3vw,48px);line-height:1.15}
+.phil .big em{color:var(--accent)}
+@media(max-width:900px){.phil{grid-template-columns:1fr}}
+.who{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:56px}
+.who>div{background:var(--ink);padding:40px 32px;min-height:260px;display:flex;flex-direction:column;justify-content:space-between;transition:background .3s}
+.who>div:hover{background:var(--ink-2)}
+.who h4{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:34px;line-height:.95}
+.who p{color:var(--mute);font-size:15px;margin-top:14px}
+@media(max-width:900px){.who{grid-template-columns:1fr}}
+.areas{display:grid;grid-template-columns:repeat(12,1fr);gap:14px;margin-top:56px}
+.area{position:relative;overflow:hidden;min-height:300px;padding:30px;display:flex;flex-direction:column;justify-content:flex-end;background:var(--ink-2);border:1px solid var(--line)}
+.area img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.35;transition:opacity .5s,transform 1.4s var(--ease)}
+.area:hover img{opacity:.55;transform:scale(1.05)}
+.area>*:not(img){position:relative}
+.area h4{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:clamp(28px,2.6vw,40px);line-height:.95;margin:10px 0}
+.area p{color:#cfc9c1;font-size:15px;max-width:40ch}
+.a1{grid-column:span 7}.a2{grid-column:span 5}.a3{grid-column:span 4}.a4{grid-column:span 4}.a5{grid-column:span 4}.a6{grid-column:span 12;min-height:220px}
+@media(max-width:900px){.areas>div{grid-column:span 12!important}}
+.steps{position:relative;margin-top:60px}
+.step{display:grid;grid-template-columns:200px 1fr 1fr;gap:40px;padding:40px 0;border-top:1px solid rgba(13,12,11,.14);align-items:start}
+.step .sn{font-family:var(--display);font-weight:900;font-size:110px;line-height:.75;color:var(--accent)}
+.step h4{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:40px;line-height:.95}
+@media(max-width:900px){.step{grid-template-columns:1fr;gap:14px}.step .sn{font-size:70px}}
+.faq{border-top:1px solid var(--line);max-width:960px}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;padding:28px 0;display:flex;justify-content:space-between;gap:30px;font-family:var(--display);font-weight:700;text-transform:uppercase;font-size:clamp(22px,2vw,30px);line-height:1.05}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary i{flex-shrink:0;width:32px;height:32px;border:1px solid var(--line-2);position:relative;transition:transform .4s var(--ease),background .3s}
+.faq summary i::before,.faq summary i::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:1px;background:currentColor;translate:-50% -50%}
+.faq summary i::after{transform:rotate(90deg);transition:transform .3s}
+.faq details[open] summary i{background:var(--accent);border-color:var(--accent);color:#120c08}
+.faq details[open] summary i::after{transform:rotate(0)}
+.faq .a{padding:0 0 30px;color:#cfc9c1;max-width:68ch}
+.book{display:grid;grid-template-columns:5fr 7fr;gap:clamp(40px,6vw,100px)}
+.slots{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.slot{padding:14px 8px;border:1px solid rgba(13,12,11,.22);text-align:center;font-size:14px;transition:all .2s}
+.slot small{display:block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#7a746c}
+.slot.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}.slot.on small{color:var(--accent)}
+@media(max-width:900px){.book{grid-template-columns:1fr}.slots{grid-template-columns:repeat(2,1fr)}}
+</style>
+
+<section class="co-hero" data-screen-label="Coaching Hero">
+  <div class="l">
+    <div class="crumb">Danny Barclay Media <b>/</b> Mental Performance</div>
+    <div>
+      <h1 class="d d-xxl rv">Strong<br>mind.<br><span class="acc">Free</span><br>rider.</h1>
+      <p class="lede rv d1" style="margin-top:30px;color:#3d3a36">Clinically-informed mental performance coaching for motocross athletes who want to grow beyond physical performance.</p>
+    </div>
+    <div class="rv d2" style="display:flex;gap:12px;flex-wrap:wrap">
+      <a href="#coaching/areas" class="btn btn-ghost">Explore Coaching <i class="arr"></i></a>
+      <a href="#coaching/inquire" class="btn btn-acc">Inquire About Sessions <i class="arr"></i></a>
+    </div>
+  </div>
+  <div class="r img-rv rv"><img src="im/young-rider.jpg" alt="Young motocross rider in helmet">
+    <div class="badge"><div class="eyebrow plain" style="color:var(--accent)">Danny Barclay, MA, LCPA, IMHP</div><p style="margin-top:8px;font-size:15px">Clinically-trained mental coach</p></div>
+  </div>
+</section>
+
+<section class="sec" id="coaching-phil" data-screen-label="Coaching Philosophy">
+  <div class="wrap phil">
+    <div>
+      <div class="eyebrow rv">Philosophy</div>
+      <p class="big rv d1" style="margin-top:28px">Your results matter. But <em>you</em> are not your results.</p>
+    </div>
+    <div>
+      <p class="body rv d1" style="font-size:19px">Danny brings his clinical training as a therapist into the world he knows best — motocross. Coaching is built on the belief that the healthiest riders are often the most resilient ones: athletes who know who they are off the bike, can name what they're feeling under pressure, and have tools to respond rather than react.</p>
+      <p class="body rv d2" style="margin-top:20px">Sessions are practical and rider-focused, grounded in clinical understanding — and, for athletes who want it, open to faith as part of the conversation.</p>
+      <div class="rv d3" style="margin-top:30px;padding:24px;border:1px solid var(--line)">
+        <div class="eyebrow">Credentials</div>
+        <p style="margin-top:10px">MA · LCPA · IMHP <span class="mute">— as listed publicly by Danny. Full professional background to be supplied and verified by Danny.</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0" data-screen-label="Coaching Who">
+  <div class="wrap">
+    <div class="eyebrow rv">Who it's for</div>
+    <h2 class="d d-xl rv d1" style="margin-top:22px">For riders —<br>and the people around them.</h2>
+    <div class="who">
+      <div class="rv"><span class="num">01</span><div><h4>Amateur &amp; youth riders</h4><p>Building confidence, focus and healthy identity early in a rider's journey.</p></div></div>
+      <div class="rv d1"><span class="num">02</span><div><h4>Pro &amp; aspiring pro athletes</h4><p>Handling pressure, expectations, injury and the weight of a career on the line.</p></div></div>
+      <div class="rv d2"><span class="num">03</span><div><h4>Parents, teams &amp; coaches</h4><p>Communication and support strategies for the people in the rider's corner.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="coaching-areas" style="padding-top:0" data-screen-label="Coaching Areas">
+  <div class="wrap">
+    <div class="eyebrow rv">Areas of focus</div>
+    <div class="areas">
+      <div class="area a1 rv"><img src="im/helmet-full.jpg" alt=""><span class="num">01</span><h4>Athlete identity &amp; confidence</h4><p>Building a sense of self that doesn't rise and fall with every moto.</p></div>
+      <div class="area a2 rv d1"><img src="im/hero-mud.jpg" alt=""><span class="num">02</span><h4>Managing performance pressure</h4><p>Tools for the gate, the last lap and the weight of expectations.</p></div>
+      <div class="area a3 rv"><span class="num">03</span><h4>Mental preparation &amp; mindset</h4><p>Pre-race routines, focus and visualization.</p></div>
+      <div class="area a4 rv d1"><span class="num">04</span><h4>Communication &amp; personal development</h4><p>With parents, mechanics, teams and sponsors.</p></div>
+      <div class="area a5 rv d2"><span class="num">05</span><h4>Resilience &amp; potential</h4><p>Bouncing back from crashes, injuries and bad weekends.</p></div>
+      <div class="area a6 rv"><img src="im/sunset-jump.jpg" alt=""><span class="num">06</span><h4>Growth beyond competition</h4><p>Who you are when the racing stops — and building a life that holds up.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec light" data-screen-label="Coaching Process">
+  <div class="wrap">
+    <div class="eyebrow rv">The process</div>
+    <h2 class="d d-xl rv d1" style="margin-top:22px">How coaching works</h2>
+    <div class="steps">
+      <div class="step rv"><div class="sn">01</div><h4>Intro call</h4><p class="body">A free, no-pressure conversation to understand where you are and whether coaching is the right fit.</p></div>
+      <div class="step rv"><div class="sn">02</div><h4>Assessment</h4><p class="body">We map your goals, stressors, strengths and what's getting in the way — on and off the bike.</p></div>
+      <div class="step rv"><div class="sn">03</div><h4>Sessions</h4><p class="body">Regular one-on-one sessions, in person or virtual, with practical tools between them.</p></div>
+      <div class="step rv"><div class="sn">04</div><h4>Race-ready</h4><p class="body">Routines and reflection you can take to the track — and keep long after the season ends.</p></div>
+    </div>
+    <p class="note" style="margin-top:24px">Process shown as a draft structure — confirm format, session length and pricing with Danny.</p>
+  </div>
+</section>
+
+<section class="sec" data-screen-label="Coaching FAQ">
+  <div class="wrap">
+    <div class="eyebrow rv">FAQ</div>
+    <h2 class="d d-xl rv d1" style="margin:22px 0 50px">Questions riders ask.</h2>
+    <div class="faq rv d2">
+      <details open><summary>Is this therapy?<i></i></summary><div class="a">Danny is clinically trained, which shapes how he coaches. Mental performance coaching focuses on performance, mindset and personal growth. If clinical support is a better fit, Danny will talk openly with you about appropriate next steps.</div></details>
+      <details><summary>Do I need to be a pro?<i></i></summary><div class="a">No. Coaching is for riders at every level — youth, amateur, aspiring pro and professional — as well as parents and teams.</div></details>
+      <details><summary>Are sessions in person or virtual?<i></i></summary><div class="a">Format options will be confirmed by Danny. The booking form below lets you share your preference.</div></details>
+      <details><summary>Is faith part of coaching?<i></i></summary><div class="a">Only if you want it to be. Danny's faith is central to his life and mission, and he welcomes that conversation for athletes who are interested — but it's never a requirement.</div></details>
+      <details><summary>How do parents get involved?<i></i></summary><div class="a">For youth riders, parents are part of the conversation from the intro call onward, with clear communication about goals and progress.</div></details>
+    </div>
+  </div>
+</section>
+
+<section class="sec warm" id="coaching-inquire" data-screen-label="Coaching Booking">
+  <div class="wrap book">
+    <div>
+      <div class="eyebrow rv">Book</div>
+      <h2 class="d d-xl rv d1" style="margin:22px 0 24px">Inquire about sessions.</h2>
+      <p class="body rv d2">Start with a free intro call. Pick a time that works and Danny will confirm personally.</p>
+      <p class="cms rv d3" style="margin-top:30px">Booking calendar — connects to scheduling tool</p>
+    </div>
+    <div class="form-box">
+      <form class="form" data-form>
+        <div class="f"><label for="co-n">Rider name</label><input id="co-n" required placeholder="Full name"></div>
+        <div class="f"><label for="co-e">Email</label><input id="co-e" type="email" required placeholder="you@email.com"></div>
+        <div class="f"><label for="co-a">Rider age / level</label><select id="co-a"><option>Youth</option><option>Amateur</option><option>Aspiring pro</option><option>Professional</option><option>Parent / team</option></select></div>
+        <div class="f"><label for="co-f">Preferred format</label><select id="co-f"><option>Virtual</option><option>In person</option><option>No preference</option></select></div>
+        <div class="f full"><label>Intro call — choose a slot</label>
+          <div class="slots" data-single>
+            <button type="button" class="slot"><small>Mon</small>10:00 AM</button><button type="button" class="slot"><small>Tue</small>2:00 PM</button><button type="button" class="slot"><small>Wed</small>11:30 AM</button><button type="button" class="slot"><small>Thu</small>4:00 PM</button>
+          </div></div>
+        <div class="f full"><label for="co-m">What would you like to work on?</label><textarea id="co-m" placeholder="Pressure, confidence, coming back from injury…"></textarea></div>
+        <div class="f full" style="flex-direction:row;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap"><span class="note" style="color:#7b7166">Confidential · secured form</span><button class="btn btn-acc" type="submit">Request intro call <i class="arr"></i></button></div>
+      </form>
+      <div class="form-ok"><div class="d d-l acc">Request sent.</div><p class="lede" style="margin-top:16px;color:#1c1916">Danny will confirm your intro call by email.</p></div>
+    </div>
+  </div>
+</section>
+
+</main>
+<main class="page" data-page="podcast" data-screen-label="Page: podcast">
+<style>
+.pd-hero{min-height:100vh;position:relative;display:flex;align-items:center;overflow:hidden;padding:150px 0 80px}
+.pd-hero>img{position:absolute;right:0;top:0;height:100%;width:55%;object-fit:cover;filter:grayscale(1) contrast(1.15) brightness(.7)}
+.pd-hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--ink) 45%,rgba(13,12,11,.4) 75%,rgba(13,12,11,.7));z-index:1}
+.pd-hero .wrap{position:relative;z-index:2;width:100%}
+.pd-title{font-size:clamp(70px,13vw,230px)}
+.pd-title .o{color:transparent;-webkit-text-stroke:1.5px var(--paper)}
+.wave{display:flex;gap:3px;align-items:center;height:40px;margin:30px 0}
+.wave i{width:3px;background:var(--accent);animation:wv 1.2s ease-in-out infinite;border-radius:2px}
+@keyframes wv{0%,100%{height:15%}50%{height:100%}}
+.feat-ep{display:grid;grid-template-columns:7fr 5fr;gap:0;border:1px solid var(--line);background:var(--ink-2)}
+.feat-ep .vid{aspect-ratio:16/10}
+.feat-ep .vid img{width:100%;height:100%;object-fit:cover}
+.feat-ep .t{padding:clamp(28px,4vw,56px);display:flex;flex-direction:column;justify-content:space-between;gap:30px}
+@media(max-width:900px){.feat-ep{grid-template-columns:1fr}}
+.player{display:flex;align-items:center;gap:16px;padding:14px;border:1px solid var(--line-2);background:var(--ink)}
+.player .pp{width:46px;height:46px;border-radius:50%;background:var(--accent);color:#120c08;display:grid;place-items:center;flex-shrink:0}
+.player .pp::after{content:"";margin-left:3px;border-left:11px solid currentColor;border-top:7px solid transparent;border-bottom:7px solid transparent}
+.player.playing .pp::after{margin:0;border:0;width:12px;height:14px;border-left:4px solid currentColor;border-right:4px solid currentColor}
+.player .bar{flex:1;height:3px;background:var(--line-2);position:relative;cursor:pointer}
+.player .bar b{position:absolute;left:0;top:0;bottom:0;width:0;background:var(--accent)}
+.player .tm{font-size:12px;font-variant-numeric:tabular-nums;color:var(--mute);min-width:84px;text-align:right}
+.ep-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:50px}
+.ep-card{cursor:pointer;border-top:2px solid var(--line-2);padding-top:22px;transition:border-color .3s}
+.ep-card:hover{border-color:var(--accent)}
+.ep-card .th{aspect-ratio:16/10;overflow:hidden;position:relative;margin-bottom:22px}
+.ep-card .th img{width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease);filter:grayscale(.4)}
+.ep-card:hover .th img{transform:scale(1.06);filter:none}
+.ep-card .th .n{position:absolute;left:14px;top:10px;font-family:var(--display);font-weight:900;font-size:64px;line-height:1;color:var(--paper);text-shadow:0 4px 30px rgba(0,0,0,.5)}
+.ep-card h3{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:28px;line-height:1;margin:10px 0 12px}
+.ep-card p{color:var(--mute);font-size:15px}
+.ep-card .ep-blank .ph{aspect-ratio:16/10}
+@media(max-width:900px){.ep-cards{grid-template-columns:1fr}}
+.topics{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.platforms{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:50px}
+.platforms a{background:var(--ink);padding:36px 28px;display:flex;justify-content:space-between;align-items:center;font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:28px;transition:background .3s,color .3s}
+.platforms a:hover{background:var(--accent);color:#120c08}
+@media(max-width:900px){.platforms{grid-template-columns:1fr 1fr}}
+/* episode modal */
+.ep-page-hero{position:relative;padding:80px clamp(28px,4vw,60px) 40px;overflow:hidden}
+.ep-page-hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.25;filter:grayscale(1)}
+.ep-page-hero>*:not(img){position:relative}
+.ep-page-body{padding:40px clamp(28px,4vw,60px) 60px;display:grid;grid-template-columns:2fr 1fr;gap:50px}
+@media(max-width:800px){.ep-page-body{grid-template-columns:1fr}}
+</style>
+
+<section class="pd-hero" data-screen-label="Podcast Hero">
+  <img src="im/mic.jpg" alt="Studio microphone">
+  <div class="wrap">
+    <div class="crumb">Danny Barclay Media <b>/</b> Podcast</div>
+    <h1 class="d pd-title rv">The Danny<br>Barclay<br><span class="o">Podcast</span></h1>
+    <div class="wave rv d1" id="wave"></div>
+    <p class="lede rv d2">Honest, long-form conversations with riders, builders and the people behind motocross — about performance, development, mindset and what makes this sport worth it.</p>
+    <div class="rv d3" style="display:flex;gap:12px;flex-wrap:wrap;margin-top:36px">
+      <a href="#podcast/listen" class="btn btn-acc">Subscribe &amp; Follow <i class="arr"></i></a>
+      <button class="btn btn-ghost" data-ep-open="3">Play latest <i class="arr"></i></button>
+    </div>
+  </div>
+</section>
+
+<section class="sec-tight" data-screen-label="Podcast Featured">
+  <div class="wrap">
+    <div class="eyebrow rv" style="margin-bottom:30px">Latest episode</div>
+    <div class="feat-ep rv">
+      <div class="vid" data-ep-open="3"><img src="im/night-jump.jpg" alt=""><div class="play"></div></div>
+      <div class="t">
+        <div>
+          <div class="tag acc">Ep. 03</div>
+          <h2 class="d d-m" style="margin:18px 0 10px">Building the Future of Arenacross</h2>
+          <div class="mute" style="letter-spacing:.04em">w/ Bobby Snyder</div>
+          <p class="body" style="margin-top:20px;font-size:16px">In just four years, Bobby Snyder has taken Partzilla Arenacross from a local amateur series to a national championship broadcast live on FOX Sports. Recorded on the weekend of the series' first live FOX Sports broadcast — how it started, the vision, rider safety, making racing more accessible, and his heart for the moto community.</p>
+        </div>
+        <div class="player" data-player><button class="pp" aria-label="Play"></button><div class="bar"><b></b></div><div class="tm">0:00 / preview</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" data-screen-label="Podcast Episodes">
+  <div class="wrap">
+    <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap">
+      <div><div class="eyebrow rv">All episodes</div><h2 class="d d-xl rv d1" style="margin-top:22px">Conversations</h2></div>
+      <span class="cms rv d2">New episodes published via CMS</span>
+    </div>
+    <div class="ep-cards">
+      <div class="ep-card rv" data-ep-open="3"><div class="th"><img src="im/night-jump.jpg" alt=""><span class="n">03</span></div><span class="tag">Arenacross</span><h3>Building the Future of Arenacross</h3><p>w/ Bobby Snyder — entrepreneurship, rider safety, accessibility and the $50,000 championship finale at Lincoln Trail.</p></div>
+      <div class="ep-card rv d1" data-ep-open="2"><div class="th"><img src="im/young-rider.jpg" alt=""><span class="n">02</span></div><span class="tag">Athlete mindset</span><h3>Inside the Mind of a 14-Year-Old 2X Loretta Lynn's Champion</h3><p>w/ Mason Murdy — what it takes mentally to win at the biggest amateur stage in the sport.</p></div>
+      <div class="ep-card rv d2" data-ep-open="1"><div class="th"><img src="im/rider-mud.jpg" alt=""><span class="n">01</span></div><span class="tag">Rider development</span><h3>The Physical Side of Motocross Nobody Talks About</h3><p>w/ Drew Whitehead — the physical demands of racing that rarely make the highlight reel.</p></div>
+    </div>
+    <div class="topics rv">
+      <span class="mute" style="font-size:13px;letter-spacing:.14em;text-transform:uppercase;align-self:center;margin-right:8px">Topics</span>
+      <span class="chip">Motocross performance</span><span class="chip">Rider development</span><span class="chip">Arenacross</span><span class="chip">Athlete mindset</span><span class="chip">People behind the sport</span>
+    </div>
+  </div>
+</section>
+
+<section class="sec light" data-screen-label="Podcast Intro">
+  <div class="wrap" style="display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,6vw,100px)" id="pd-intro">
+    <div><div class="eyebrow rv">About the show</div><h2 class="d d-l rv d1" style="margin-top:22px">The stories between the motos.</h2></div>
+    <div>
+      <p class="body rv d1" style="font-size:19px">Hosted by Danny Barclay — mental coach, videographer and lifelong student of the sport — the podcast goes beyond results to the people, decisions and mindsets that shape motocross.</p>
+      <p class="body rv d2" style="margin-top:18px">Guests range from young champions to the builders growing the sport, with conversations that are as much about character as they are about racing.</p>
+      <div class="rv d3" style="margin-top:30px"><a href="#contact" class="link">Pitch a guest →</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="podcast-listen" data-screen-label="Podcast Listen">
+  <div class="wrap">
+    <div class="eyebrow rv">Listen everywhere</div>
+    <h2 class="d d-xl rv d1" style="margin-top:22px">Subscribe &amp; follow.</h2>
+    <div class="platforms rv d2">
+      <a href="https://podcasts.apple.com/us/search?term=the%20danny%20barclay%20podcast" target="_blank" rel="noopener">Apple <span>↗</span></a>
+      <a href="https://open.spotify.com/episode/5Yb7b30bm45dNpWcWQx6AU" target="_blank" rel="noopener">Spotify <span>↗</span></a>
+      <a href="https://music.amazon.com/search/the%20danny%20barclay%20podcast" target="_blank" rel="noopener">Amazon <span>↗</span></a>
+      <a href="https://www.youtube.com/results?search_query=the+danny+barclay+podcast" target="_blank" rel="noopener">YouTube <span>↗</span></a>
+    </div>
+  </div>
+</section>
+<style>@media(max-width:800px){#pd-intro{grid-template-columns:1fr!important}}</style>
+
+</main>
+<main class="page" data-page="shop" data-screen-label="Page: shop">
+<style>
+.sh-hero{padding:170px 0 60px;background:var(--paper);color:var(--ink)}
+.sh-hero .crumb{color:#7a746c}
+.sh-top{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap}
+.sh-feat{display:grid;grid-template-columns:1.4fr 1fr;gap:20px;margin-top:60px}
+.sh-feat .ph{min-height:520px}
+.sh-feat .side{display:grid;gap:20px}
+.sh-feat .side .ph{min-height:0}
+.sh-feat .ov{position:relative}
+.sh-feat .ov .lab{position:absolute;left:24px;bottom:24px;right:24px;display:flex;justify-content:space-between;align-items:flex-end}
+@media(max-width:900px){.sh-feat{grid-template-columns:1fr}.sh-feat .ph{min-height:340px}.sh-feat .side .ph{min-height:220px}}
+.shop-bar{position:sticky;top:78px;z-index:5;background:rgba(242,238,232,.92);backdrop-filter:blur(12px);border-bottom:1px solid rgba(13,12,11,.12)}
+.shop-bar .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;height:72px;overflow-x:auto}
+.cat-tabs{display:flex;gap:4px}
+.cat-tabs button{padding:10px 14px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;font-weight:500;color:#5a554e;white-space:nowrap;position:relative}
+.cat-tabs button.on{color:var(--ink)}
+.cat-tabs button.on::after{content:"";position:absolute;left:14px;right:14px;bottom:2px;height:2px;background:var(--accent)}
+.p-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:40px 20px;padding:50px 0 0}
+.p-card{cursor:pointer}
+.p-card .ph{aspect-ratio:4/5;transition:transform .6s var(--ease)}
+.p-card:hover .ph{transform:translateY(-6px)}
+.p-card .ph .qa{position:absolute;left:12px;right:12px;bottom:12px;height:46px;background:var(--ink);color:var(--paper);font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;display:grid;place-items:center;opacity:0;transform:translateY(10px);transition:all .35s var(--ease)}
+.p-card:hover .qa{opacity:1;transform:none}
+.p-card .ph .badge{position:absolute;top:12px;left:12px;font-size:10px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;padding:5px 8px;background:var(--ink);color:var(--paper)}
+.p-card .meta{display:flex;justify-content:space-between;gap:12px;margin-top:16px;align-items:baseline}
+.p-card h4{font-family:var(--display);font-weight:700;text-transform:uppercase;font-size:22px;line-height:1}
+.p-card .cat{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#7a746c;margin-top:6px}
+.p-card .pr{font-size:14px;color:#5a554e;white-space:nowrap}
+.p-card.hide{display:none}
+@media(max-width:1000px){.p-grid{grid-template-columns:repeat(2,1fr)}}
+.future{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:90px;background:var(--ink);color:var(--paper)}
+.future .t{padding:clamp(36px,5vw,80px)}
+.future img{width:100%;height:100%;object-fit:cover;min-height:380px}
+@media(max-width:900px){.future{grid-template-columns:1fr}}
+.trust{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;padding:60px 0;border-top:1px solid rgba(13,12,11,.12);margin-top:90px}
+.trust b{display:block;font-family:var(--display);text-transform:uppercase;font-size:20px;margin-bottom:6px}
+.trust span{font-size:14px;color:#5a554e}
+@media(max-width:800px){.trust{grid-template-columns:1fr 1fr}}
+/* product modal */
+.pdp{display:grid;grid-template-columns:1.1fr 1fr}
+.pdp .gal{display:grid;gap:8px;padding:8px}
+.pdp .gal .ph:first-child{aspect-ratio:1}
+.pdp .gal .thumbs{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.pdp .gal .thumbs .ph{aspect-ratio:1}
+.pdp .info{padding:clamp(28px,4vw,56px);display:flex;flex-direction:column;gap:24px}
+.opt-label{font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;color:var(--mute);margin-bottom:10px;display:flex;justify-content:space-between}
+.qty{display:inline-flex;border:1px solid var(--line-2);height:54px}
+.qty button{width:46px;font-size:18px}.qty span{width:40px;display:grid;place-items:center}
+@media(max-width:800px){.pdp{grid-template-columns:1fr}}
+.cart-items{flex:1;overflow:auto;padding:0 28px}
+.ci{display:grid;grid-template-columns:72px 1fr auto;gap:16px;padding:20px 0;border-bottom:1px solid var(--line);align-items:center}
+.ci .ph{width:72px;height:88px}
+.ci h5{font-family:var(--display);text-transform:uppercase;font-size:18px;line-height:1}
+.ci .v{font-size:13px;color:var(--mute);margin-top:4px}
+.ci .rm{font-size:12px;color:var(--mute);text-decoration:underline}
+</style>
+
+<section class="sh-hero" data-screen-label="Shop Hero">
+  <div class="wrap">
+    <div class="crumb">Danny Barclay Media <b>/</b> Shop</div>
+    <div class="sh-top">
+      <h1 class="d d-xxl rv">The<br>Shop</h1>
+      <p class="lede rv d1" style="color:#3d3a36;max-width:34ch">Books, journals, apparel and resources built to support the whole rider — mind, body and spirit.</p>
+    </div>
+    <div class="sh-feat">
+      <div class="ph ov rv"><img class="pimg" src="im/p-journal.jpg" alt="Mental Performance Journal"><div class="lab"><div><div class="eyebrow plain" style="color:var(--accent)">Featured</div><div class="d d-m">Mental Performance Journal</div></div><button class="btn btn-ghost" data-pdp="journal" style="background:var(--paper);color:var(--ink);border-color:var(--paper)">View <i class="arr"></i></button></div></div>
+      <div class="side">
+        <div class="ph ov rv d1"><img class="pimg" src="im/p-apparel.jpg" alt="Apparel"><div class="lab"><div class="d d-s">Apparel</div><button class="link" data-cat-jump="apparel">Shop →</button></div></div>
+        <div class="ph ov rv d2"><img class="pimg" src="im/p-notebook.jpg" alt="Books"><div class="lab"><div class="d d-s">Books</div><button class="link" data-cat-jump="books">Shop →</button></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="shop-bar light">
+  <div class="wrap">
+    <div class="cat-tabs" id="cat-tabs">
+      <button class="on" data-c="all">All</button><button data-c="books">Books</button><button data-c="journals">Journals</button><button data-c="apparel">Apparel</button><button data-c="merch">Merch</button><button data-c="digital">Digital</button><button data-c="courses">Courses</button>
+    </div>
+    <span class="note" style="white-space:nowrap" id="p-count">8 items</span>
+  </div>
+</div>
+
+<section class="light" style="padding-bottom:90px" data-screen-label="Shop Grid">
+  <div class="wrap">
+    <div class="p-grid" id="p-grid">
+      <div class="p-card rv" data-c="books" data-pdp="book"><div class="ph"><img class="pimg" src="im/p-book.jpg" alt="Book"><span class="badge">Coming soon</span><div class="qa">Quick view</div></div><div class="meta"><div><h4>Book Title</h4><div class="cat">Books</div></div><span class="pr">Price TBA</span></div></div>
+      <div class="p-card rv d1" data-c="journals" data-pdp="journal"><div class="ph"><img class="pimg" src="im/p-notebook.jpg" alt="Journal"><div class="qa">Quick view</div></div><div class="meta"><div><h4>Performance Journal</h4><div class="cat">Journals</div></div><span class="pr">Price TBA</span></div></div>
+      <div class="p-card rv d2" data-c="apparel" data-pdp="tee"><div class="ph"><img class="pimg" src="im/p-tees.jpg" alt="Tee"><div class="qa">Quick view</div></div><div class="meta"><div><h4>DBM Tee</h4><div class="cat">Apparel</div></div><span class="pr">Price TBA</span></div></div>
+      <div class="p-card rv d3" data-c="apparel" data-pdp="hoodie"><div class="ph"><img class="pimg" src="im/p-hoodie.jpg" alt="Hoodie"><div class="qa">Quick view</div></div><div class="meta"><div><h4>DBM Hoodie</h4><div class="cat">Apparel</div></div><span class="pr">Price TBA</span></div></div>
+      <div class="p-card rv" data-c="merch" data-pdp="hat"><div class="ph"><img class="pimg" src="im/p-apparel.jpg" alt="Hat"><div class="qa">Quick view</div></div><div class="meta"><div><h4>Branded Hat</h4><div class="cat">Merch</div></div><span class="pr">Price TBA</span></div></div>
+      <div class="p-card rv d1" data-c="merch" data-pdp="sticker"><div class="ph"><img class="pimg" src="im/helmet-close.jpg" alt="Sticker pack"><div class="qa">Quick view</div></div><div class="meta"><div><h4>Sticker Pack</h4><div class="cat">Merch</div></div><span class="pr">Price TBA</span></div></div>
+      <div class="p-card rv d2" data-c="digital" data-pdp="digital"><div class="ph"><img class="pimg" src="im/p-digital.jpg" alt="Digital resource"><span class="badge">Instant download</span><div class="qa">Quick view</div></div><div class="meta"><div><h4>Digital Resource</h4><div class="cat">Digital</div></div><span class="pr">Price TBA</span></div></div>
+      <div class="p-card rv d3" data-c="courses" data-pdp="course"><div class="ph"><img class="pimg" src="im/filming-wide.jpg" alt="Online course"><span class="badge">Future</span><div class="qa">Quick view</div></div><div class="meta"><div><h4>Online Course</h4><div class="cat">Courses</div></div><span class="pr">Coming soon</span></div></div>
+    </div>
+    <p class="note" style="margin-top:30px;color:#7a746c">Sample placeholders only — product names, prices and availability to be supplied. Variations, inventory and digital delivery handled by the e-commerce platform.</p>
+
+    <div class="future rv">
+      <img src="im/filming-wide.jpg" alt="">
+      <div class="t">
+        <div class="eyebrow">Coming next</div>
+        <h2 class="d d-l" style="margin:20px 0">Courses &amp; education</h2>
+        <p class="body">The store is built to grow into online courses and educational resources for riders, parents and coaches. Join the list to hear first.</p>
+        <form class="news" data-news style="max-width:420px;margin-top:30px"><input type="email" placeholder="Email address" required aria-label="Email"><button>Notify me</button></form>
+      </div>
+    </div>
+
+    <div class="trust">
+      <div><b>Secure checkout</b><span>Encrypted payments</span></div>
+      <div><b>Digital delivery</b><span>Instant downloads</span></div>
+      <div><b>Shipping</b><span>Details to be confirmed</span></div>
+      <div><b>Support</b><span>Real humans, real replies</span></div>
+    </div>
+  </div>
+</section>
+
+</main>
+<main class="page" data-page="ministry" data-screen-label="Page: ministry">
+<style>
+.mn{background:#efe8dd;color:#1c1916}
+.mn .eyebrow{color:#7b7166}
+.mn .body{color:#4a443d}
+.mn-hero{min-height:100vh;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:0}
+.mn-hero .t{padding:170px var(--pad) 80px}
+.mn-hero .im{height:100%;min-height:100vh;position:relative;overflow:hidden}
+.mn-hero .im img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:sepia(.2)}
+.mn-hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(56px,7vw,124px);line-height:.95;letter-spacing:-.02em}
+.mn-hero h1 em{color:var(--accent)}
+.mn .crumb{color:#7b7166}
+@media(max-width:900px){.mn-hero{grid-template-columns:1fr}.mn-hero .im{min-height:420px}}
+.verse{text-align:center;padding:clamp(90px,12vw,170px) var(--pad);max-width:1100px;margin:0 auto}
+.verse p{font-family:var(--serif);font-size:clamp(32px,3.8vw,60px);line-height:1.15}
+.verse cite{display:block;margin-top:30px;font-style:normal;font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:#7b7166}
+.testi{display:grid;grid-template-columns:5fr 7fr;gap:clamp(40px,6vw,100px);align-items:center}
+.testi .slot-w{aspect-ratio:4/5;position:relative}
+.testi image-slot{width:100%;height:100%}
+@media(max-width:900px){.testi{grid-template-columns:1fr}}
+.inv{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:56px}
+.inv>div{background:#f7f2ea;padding:36px 30px;min-height:300px;display:flex;flex-direction:column;justify-content:space-between;border:1px solid rgba(28,25,22,.08);transition:transform .5s var(--ease),box-shadow .5s}
+.inv>div:hover{transform:translateY(-6px);box-shadow:0 30px 60px -30px rgba(28,25,22,.3)}
+.inv h4{font-family:var(--serif);font-size:36px;line-height:1.05;margin:16px 0 12px}
+@media(max-width:900px){.inv{grid-template-columns:1fr}}
+.devos{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid rgba(28,25,22,.15);margin-top:50px}
+.devo{padding:34px 30px 34px 0;border-bottom:1px solid rgba(28,25,22,.15);cursor:pointer;transition:padding .4s var(--ease)}
+.devo:hover{padding-left:12px}
+.devo .dt{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#7b7166}
+.devo h4{font-family:var(--serif);font-size:30px;line-height:1.1;margin:12px 0}
+.devo:hover h4{color:var(--accent)}
+@media(max-width:900px){.devos{grid-template-columns:1fr}}
+.stories{display:grid;grid-template-columns:1.4fr 1fr;gap:20px;margin-top:50px}
+.stories .ph{min-height:420px}
+.stories .stack{display:grid;gap:20px}
+.stories .stack .ph{min-height:0}
+@media(max-width:900px){.stories{grid-template-columns:1fr}.stories .ph{min-height:260px}}
+.connect{background:#1c1916;color:#efe8dd;padding:clamp(80px,10vw,140px) 0}
+.connect-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(239,232,221,.12);margin-top:50px;border:1px solid rgba(239,232,221,.12)}
+.connect-grid a{background:#1c1916;padding:40px 30px;transition:background .3s}
+.connect-grid a:hover{background:#262220}
+.connect-grid h4{font-family:var(--serif);font-size:34px;margin:14px 0 10px}
+.connect-grid p{color:#a99f93;font-size:15px}
+@media(max-width:900px){.connect-grid{grid-template-columns:1fr}}
+</style>
+<div class="mn">
+<section class="mn-hero" data-screen-label="Ministry Hero">
+  <div class="t">
+    <div class="crumb">Danny Barclay Media <b>/</b> Ministry</div>
+    <div class="eyebrow rv">Faith · Community · Motocross</div>
+    <h1 class="rv d1" style="margin:28px 0">More than<br>the <em>race.</em></h1>
+    <p class="lede rv d2" style="color:#4a443d">Helping riders spiritually as well as mentally — on and off the track. Faith is the foundation underneath everything Danny Barclay Media does.</p>
+    <div class="rv d3" style="margin-top:36px;display:flex;gap:12px;flex-wrap:wrap"><a href="#ministry/connect" class="btn btn-acc">Get involved <i class="arr"></i></a><a href="#ministry/devotionals" class="btn btn-ghost">Read devotionals <i class="arr"></i></a></div>
+  </div>
+  <div class="im img-rv rv"><img src="im/bible-top.jpg" alt="Open Bible on a table"></div>
+</section>
+
+<div class="verse" data-screen-label="Ministry Verse">
+  <p class="rv">“Let us run with perseverance the race marked out for us, fixing our eyes on Jesus.”</p>
+  <cite class="rv d1">Hebrews 12:1–2</cite>
+</div>
+
+<section class="sec" style="padding-top:0" data-screen-label="Ministry Testimony">
+  <div class="wrap testi">
+    <div class="slot-w rv"><img src="im/sunset-jump.jpg" alt="Rider at sunset" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"></div>
+    <div>
+      <div class="eyebrow rv">Danny's testimony</div>
+      <h2 class="rv d1" style="font-family:var(--serif);font-weight:400;font-size:clamp(40px,4.4vw,72px);line-height:1;margin:24px 0">A personal story, in Danny's own words.</h2>
+      <p class="body rv d2" style="font-size:19px">This space is reserved for Danny's faith journey and testimony — written and supplied by Danny. It will sit here as a long-form, personal piece with photography.</p>
+      <p class="cms rv d3" style="margin-top:26px">Awaiting content from Danny</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0" data-screen-label="Ministry Involvement">
+  <div class="wrap">
+    <div class="eyebrow rv">In the paddock</div>
+    <h2 class="rv d1" style="font-family:var(--serif);font-weight:400;font-size:clamp(44px,5vw,84px);line-height:1;margin-top:22px">How the ministry shows up.</h2>
+    <div class="inv">
+      <div class="rv"><span class="num">01</span><div><h4>Motocross ministry</h4><p class="body" style="font-size:15px">Being present at the track for riders and families — encouragement, prayer and real conversation.</p></div></div>
+      <div class="rv d1"><span class="num">02</span><div><h4>Speaking</h4><p class="body" style="font-size:15px">Talks for churches, events, teams and youth groups on faith, identity and performance.</p></div></div>
+      <div class="rv d2"><span class="num">03</span><div><h4>Devotionals</h4><p class="body" style="font-size:15px">Short, honest reflections written for riders and anyone chasing something hard.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="ministry-devotionals" style="padding-top:0" data-screen-label="Ministry Devotionals">
+  <div class="wrap">
+    <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap">
+      <div><div class="eyebrow rv">Devotionals</div><h2 class="rv d1" style="font-family:var(--serif);font-weight:400;font-size:clamp(44px,5vw,84px);line-height:1;margin-top:22px">Fuel for the week.</h2></div>
+      <span class="cms">Published via CMS</span>
+    </div>
+    <div class="devos">
+      <div class="devo rv"><div class="dt">Devotional · Placeholder</div><h4>Devotional title</h4><p class="body" style="font-size:15px">Short excerpt from Danny's devotional appears here.</p></div>
+      <div class="devo rv d1"><div class="dt">Devotional · Placeholder</div><h4>Devotional title</h4><p class="body" style="font-size:15px">Short excerpt from Danny's devotional appears here.</p></div>
+      <div class="devo rv d2"><div class="dt">Devotional · Placeholder</div><h4>Devotional title</h4><p class="body" style="font-size:15px">Short excerpt from Danny's devotional appears here.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0" data-screen-label="Ministry Stories">
+  <div class="wrap">
+    <div class="eyebrow rv">Community stories</div>
+    <h2 class="rv d1" style="font-family:var(--serif);font-weight:400;font-size:clamp(44px,5vw,84px);line-height:1;margin-top:22px">People, not podiums.</h2>
+    <div class="stories">
+      <div class="ph rv"><span>Community story — feature photo<br>(supplied by Danny)</span></div>
+      <div class="stack"><div class="ph rv d1"><span>Story photo</span></div><div class="ph rv d2"><span>Story photo</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="connect" id="ministry-connect" data-screen-label="Ministry Connect">
+  <div class="wrap">
+    <div class="eyebrow rv" style="color:#a99f93">Connect</div>
+    <h2 class="rv d1" style="font-family:var(--serif);font-weight:400;font-size:clamp(48px,6vw,100px);line-height:.95;margin-top:22px">There's a seat<br>at the table.</h2>
+    <div class="connect-grid">
+      <a href="#contact" class="rv"><span class="num">01</span><h4>Request prayer</h4><p>Reach out privately — Danny would be glad to pray with you.</p></a>
+      <a href="#contact" class="rv d1"><span class="num">02</span><h4>Book Danny to speak</h4><p>Churches, events, teams and youth groups.</p></a>
+      <a href="#contact" class="rv d2"><span class="num">03</span><h4>Get involved</h4><p>Serve alongside the ministry at the track.</p></a>
+    </div>
+  </div>
+</section>
+</div>
+
+</main>
+<main class="page" data-page="about" data-screen-label="Page: about">
+<style>
+.ab-hero{position:relative;min-height:100vh;display:grid;grid-template-columns:7fr 5fr;padding-top:78px}
+.ab-hero .t{padding:90px var(--pad) 60px;display:flex;flex-direction:column;justify-content:flex-end}
+.ab-hero .pt{position:relative}
+.ab-hero .pt image-slot{position:absolute;inset:0;width:100%;height:100%}
+.ab-name{font-size:clamp(90px,16vw,280px);line-height:.78}
+.ab-name span{display:block}
+.ab-name .o{color:transparent;-webkit-text-stroke:1.5px var(--paper)}
+@media(max-width:900px){.ab-hero{grid-template-columns:1fr}.ab-hero .pt{height:560px}}
+.ab-story{display:grid;grid-template-columns:3fr 9fr;gap:40px}
+.ab-story .side{position:sticky;top:120px;align-self:start}
+.ab-story .drop::first-letter{font-family:var(--display);font-weight:900;font-size:5.4em;float:left;line-height:.8;margin:6px 14px 0 0;color:var(--accent)}
+@media(max-width:900px){.ab-story{grid-template-columns:1fr}.ab-story .side{position:static}}
+.tl{position:relative;margin-top:60px}
+.tl::before{content:"";position:absolute;left:0;right:0;top:34px;height:1px;background:var(--line-2)}
+.tl-row{display:grid;grid-template-columns:repeat(5,1fr);gap:24px}
+.tl-i{position:relative;padding-top:70px}
+.tl-i::before{content:"";position:absolute;top:28px;left:0;width:13px;height:13px;background:var(--ink);border:1.5px solid var(--accent);transform:rotate(45deg)}
+.tl-i.on::before{background:var(--accent)}
+.tl-i .yr{font-family:var(--display);font-weight:800;font-size:15px;letter-spacing:.14em;color:var(--accent);position:absolute;top:0;left:0}
+.tl-i h4{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:26px;line-height:1;margin-bottom:10px}
+.tl-i p{font-size:15px;color:var(--mute)}
+@media(max-width:900px){.tl::before{left:6px;right:auto;top:0;bottom:0;width:1px;height:auto}.tl-row{grid-template-columns:1fr}.tl-i{padding:0 0 0 40px}.tl-i::before{top:4px;left:0}.tl-i .yr{position:static;display:block;margin-bottom:8px}}
+.chap{display:grid;grid-template-columns:1fr 1fr;min-height:640px}
+.chap .im{position:relative;overflow:hidden}
+.chap .im img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.chap .tx{padding:clamp(48px,7vw,110px) var(--pad);display:flex;flex-direction:column;justify-content:center}
+.chap.rev .im{order:2}
+@media(max-width:900px){.chap{grid-template-columns:1fr}.chap .im{height:380px}.chap.rev .im{order:0}}
+.values{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--line);margin-top:56px}
+.values>div{padding:40px 30px 40px 0;border-right:1px solid var(--line);margin-right:30px}
+.values>div:last-child{border:0;margin:0}
+.values h4{font-family:var(--display);font-weight:900;text-transform:uppercase;font-size:clamp(40px,4vw,64px);line-height:.85;margin:16px 0 14px}
+@media(max-width:900px){.values{grid-template-columns:1fr 1fr}.values>div{border:0}}
+</style>
+
+<section class="ab-hero" data-screen-label="About Hero">
+  <div class="t">
+    <div class="crumb">Danny Barclay Media <b>/</b> About</div>
+    <h1 class="d ab-name rv"><span>Danny</span><span class="o">Barclay</span></h1>
+    <p class="lede rv d1" style="margin-top:40px">Clinically-trained mental coach. Videographer. Podcast host. Follower of Jesus. Helping motocross riders mentally &amp; spiritually — on and off the track.</p>
+    <div class="cred rv d2" style="display:flex;gap:10px;flex-wrap:wrap;margin-top:24px"><span class="tag">MA</span><span class="tag">LCPA</span><span class="tag">IMHP</span></div>
+  </div>
+  <div class="pt rv img-rv"><img src="im/filming-wide.jpg" alt="Danny Barclay behind the camera" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"></div>
+</section>
+
+<section class="sec" data-screen-label="About Story">
+  <div class="wrap ab-story">
+    <div class="side"><div class="eyebrow">The story</div></div>
+    <div>
+      <p class="d d-l rv" style="max-width:20ch">Two callings. One track. <span class="acc">A life built around the rider.</span></p>
+      <div style="columns:2 320px;column-gap:50px;margin-top:50px" class="rv d1">
+        <p class="body drop">Danny Barclay is a clinically-trained therapist and videographer who found his place where those two worlds meet: the motocross community. Through Danny Barclay Media he captures the sport on camera, coaches riders through the mental side of racing and hosts conversations with the people who shape it.</p>
+        <p class="body" style="margin-top:18px">His personal story — how he came to motocross, his professional path and his faith journey — will be told here in his own words. <span class="mute">[Biography content to be supplied and verified by Danny. Nothing has been invented on this page.]</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec-tight" data-screen-label="About Timeline" style="border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="eyebrow rv">The journey</div>
+    <div class="tl rv d1"><div class="tl-row">
+      <div class="tl-i"><span class="yr">YEAR</span><h4>Education</h4><p>Master's degree &amp; clinical training — details to be supplied.</p></div>
+      <div class="tl-i"><span class="yr">YEAR</span><h4>Therapist</h4><p>Licensed clinical practice (LCPA) — details to be supplied.</p></div>
+      <div class="tl-i"><span class="yr">YEAR</span><h4>Behind the lens</h4><p>Starting in photo &amp; video — details to be supplied.</p></div>
+      <div class="tl-i"><span class="yr">YEAR</span><h4>Danny Barclay Media</h4><p>Media, coaching &amp; ministry come together.</p></div>
+      <div class="tl-i on"><span class="yr">NOW</span><h4>The Podcast</h4><p>The Danny Barclay Podcast launches — Ep. 1–3 released.</p></div>
+    </div></div>
+    <p class="note" style="margin-top:30px">Timeline dates and milestones to be confirmed by Danny.</p>
+  </div>
+</section>
+
+<section class="chap" data-screen-label="About Media">
+  <div class="im img-rv rv"><img src="im/filming-tall.jpg" alt="Videographer filming at sunset"></div>
+  <div class="tx"><span class="num rv">Chapter 01</span><h2 class="d d-l rv d1" style="margin:16px 0 22px">The storyteller</h2><p class="body rv d2">Danny's media work grew from a love of the sport and the people in it — photography and film that tell the story behind the result. <span class="mute">[Media journey details to be supplied.]</span></p><div class="rv d3" style="margin-top:28px"><a href="#media" class="link">See the work →</a></div></div>
+</section>
+<section class="chap rev light" data-screen-label="About Coaching">
+  <div class="im img-rv rv"><img src="im/helmet-full.jpg" alt="Rider in helmet"></div>
+  <div class="tx"><span class="num rv">Chapter 02</span><h2 class="d d-l rv d1" style="margin:16px 0 22px">The coach</h2><p class="body rv d2">As a clinically-trained mental coach (MA, LCPA, IMHP), Danny brings therapeutic understanding to athletic performance — identity, pressure, resilience and growth. <span style="color:#7a746c">[Coaching background details to be supplied.]</span></p><div class="rv d3" style="margin-top:28px"><a href="#coaching" class="link">Explore coaching →</a></div></div>
+</section>
+<section class="chap" data-screen-label="About Faith">
+  <div class="im img-rv rv"><img src="im/bible-lamp.jpg" alt="Bible under lamp light"></div>
+  <div class="tx"><span class="num rv">Chapter 03</span><h2 class="d d-l rv d1" style="margin:16px 0 22px">The mission</h2><p class="body rv d2">Faith is the why behind all of it — serving riders and families in the motocross community spiritually as well as mentally. <span class="mute">[Ministry mission details to be supplied.]</span></p><div class="rv d3" style="margin-top:28px"><a href="#ministry" class="link">The ministry →</a></div></div>
+</section>
+
+<section class="sec" data-screen-label="About Values">
+  <div class="wrap">
+    <div class="eyebrow rv">Values &amp; vision</div>
+    <h2 class="d d-xl rv d1" style="margin-top:22px;max-width:16ch">What Danny stands for.</h2>
+    <div class="values">
+      <div class="rv"><span class="num">01</span><h4>People<br>first</h4><p class="body" style="font-size:15px">The rider matters more than the result.</p></div>
+      <div class="rv d1"><span class="num">02</span><h4>Honest<br>stories</h4><p class="body" style="font-size:15px">Real moments over manufactured hype.</p></div>
+      <div class="rv d2"><span class="num">03</span><h4>Whole<br>athlete</h4><p class="body" style="font-size:15px">Mind, body and spirit — on and off the track.</p></div>
+      <div class="rv d3"><span class="num">04</span><h4>Faith<br>forward</h4><p class="body" style="font-size:15px">A mission rooted in something bigger.</p></div>
+    </div>
+    <p class="note" style="margin-top:24px">Draft values — refine with Danny.</p>
+  </div>
+</section>
+
+</main>
+<main class="page" data-page="contact" data-screen-label="Page: contact">
+<style>
+.ct-hero{padding:170px 0 70px}
+.ct-grid{display:grid;grid-template-columns:5fr 7fr;gap:clamp(40px,6vw,100px)}
+.ct-types{display:grid;gap:0;border-top:1px solid var(--line)}
+.ct-type{display:flex;justify-content:space-between;align-items:center;padding:18px 0;border-bottom:1px solid var(--line);cursor:pointer;font-family:var(--display);font-weight:700;text-transform:uppercase;font-size:22px;transition:color .2s,padding .3s var(--ease)}
+.ct-type:hover{color:var(--accent);padding-left:8px}
+.ct-type.on{color:var(--accent)}
+.ct-type i{font-style:normal;font-size:14px;color:var(--mute)}
+.ct-box{background:var(--ink-2);border:1px solid var(--line);padding:clamp(28px,4vw,56px)}
+.ct-extra{display:none;grid-column:1/-1;grid-template-columns:1fr 1fr;gap:26px 24px}
+.ct-extra.on{display:grid;animation:pageIn .5s var(--ease)}
+@media(max-width:900px){.ct-grid{grid-template-columns:1fr}.ct-extra{grid-template-columns:1fr}}
+.direct{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:50px}
+.direct>div{border-top:1px solid var(--line-2);padding-top:22px}
+.direct h4{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute);font-weight:600;margin-bottom:10px}
+@media(max-width:900px){.direct{grid-template-columns:1fr}}
+.ct-close{position:relative;overflow:hidden;min-height:70vh;display:flex;align-items:center}
+.ct-close img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.4)}
+.ct-close .wrap{position:relative;width:100%}
+</style>
+
+<section class="ct-hero" data-screen-label="Contact Hero">
+  <div class="wrap">
+    <div class="crumb">Danny Barclay Media <b>/</b> Contact &amp; Partnerships</div>
+    <h1 class="d d-xxl rv">Let's build<br>something <span class="serif it acc">real.</span></h1>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:20px" data-screen-label="Contact Form">
+  <div class="wrap ct-grid">
+    <div>
+      <p class="lede rv">Media, coaching, partnerships, the podcast or ministry — pick what you're reaching out about and Danny will get back to you personally.</p>
+      <div class="ct-types rv d1" style="margin-top:40px" id="ct-types">
+        <div class="ct-type on" data-t="media">Media production <i>01</i></div>
+        <div class="ct-type" data-t="athlete">Athlete &amp; team partnerships <i>02</i></div>
+        <div class="ct-type" data-t="brand">Brand sponsorships <i>03</i></div>
+        <div class="ct-type" data-t="business">Business collaborations <i>04</i></div>
+        <div class="ct-type" data-t="coaching">Mental performance coaching <i>05</i></div>
+        <div class="ct-type" data-t="podcast">Podcast guest <i>06</i></div>
+        <div class="ct-type" data-t="speaking">Speaking &amp; ministry <i>07</i></div>
+      </div>
+    </div>
+    <div class="ct-box form-box rv d2">
+      <form class="form" data-form>
+        <div class="f full"><label for="ct-cat">Inquiry type</label>
+          <select id="ct-cat">
+            <option value="media">Media production</option><option value="athlete">Athlete &amp; team partnerships</option><option value="brand">Brand sponsorships</option><option value="business">Business collaborations</option><option value="coaching">Mental performance coaching</option><option value="podcast">Podcast guest</option><option value="speaking">Speaking &amp; ministry</option>
+          </select></div>
+        <div class="f"><label for="ct-n">Name</label><input id="ct-n" required placeholder="Full name"></div>
+        <div class="f"><label for="ct-e">Email</label><input id="ct-e" type="email" required placeholder="you@email.com"></div>
+        <div class="f full"><label for="ct-o">Organization</label><input id="ct-o" placeholder="Team, brand, church or business"></div>
+        <div class="ct-extra on" data-x="media"><div class="f"><label>Project type</label><select><option>Photography</option><option>Video</option><option>Event coverage</option><option>Ongoing content</option></select></div><div class="f"><label>Date / timeline</label><input placeholder="When?"></div></div>
+        <div class="ct-extra" data-x="athlete"><div class="f"><label>Rider / team name</label><input placeholder="Name"></div><div class="f"><label>Class / series</label><input placeholder="e.g. 250B, Arenacross"></div></div>
+        <div class="ct-extra" data-x="brand"><div class="f"><label>Sponsorship focus</label><select><option>Podcast</option><option>Media content</option><option>Events</option><option>Open to ideas</option></select></div><div class="f"><label>Budget range</label><select><option>Prefer to discuss</option><option>Under $1k</option><option>$1k–5k</option><option>$5k+</option></select></div></div>
+        <div class="ct-extra" data-x="business"><div class="f"><label>Industry</label><input placeholder="Industry"></div><div class="f"><label>Website</label><input placeholder="https://"></div></div>
+        <div class="ct-extra" data-x="coaching"><div class="f"><label>Rider level</label><select><option>Youth</option><option>Amateur</option><option>Pro</option><option>Parent / team</option></select></div><div class="f"><label>Preferred format</label><select><option>Virtual</option><option>In person</option></select></div></div>
+        <div class="ct-extra" data-x="podcast"><div class="f"><label>Proposed guest</label><input placeholder="Yourself or someone else?"></div><div class="f"><label>Topic</label><input placeholder="What's the story?"></div></div>
+        <div class="ct-extra" data-x="speaking"><div class="f"><label>Event</label><input placeholder="Event / church name"></div><div class="f"><label>Date &amp; location</label><input placeholder="When &amp; where"></div></div>
+        <div class="f full"><label for="ct-m">Message</label><textarea id="ct-m" placeholder="Tell Danny what you have in mind."></textarea></div>
+        <div class="f full" style="flex-direction:row;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap"><span class="note">Protected by spam filtering · secure submission</span><button class="btn btn-acc" type="submit">Send message <i class="arr"></i></button></div>
+      </form>
+      <div class="form-ok"><div class="d d-l acc">Message sent.</div><p class="lede" style="margin-top:16px">Thanks for reaching out — Danny will reply personally.</p></div>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="direct">
+      <div class="rv"><h4>Social</h4><div class="socials">
+        <a class="soc" href="https://www.instagram.com/dannybarclaymedia/" target="_blank" rel="noopener">Instagram</a>
+        <a class="soc" href="https://www.tiktok.com/@dannybarclaymedia" target="_blank" rel="noopener">TikTok</a>
+      </div></div>
+      <div class="rv d1"><h4>Connect</h4><div class="socials">
+        <a class="soc" href="https://www.facebook.com/p/Danny-Barclay-Media-61552625183579/" target="_blank" rel="noopener">Facebook</a>
+        <a class="soc" href="https://www.linkedin.com/in/-danny-barclay/" target="_blank" rel="noopener">LinkedIn</a>
+      </div></div>
+      <div class="rv d2"><h4>Email</h4><p>hello@[domain-to-confirm]</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="ct-close" data-screen-label="Contact Close">
+  <img src="im/sunset-jump.jpg" alt="">
+  <div class="wrap">
+    <h2 class="d d-xxl rv">See you<br>at the <span class="acc">track.</span></h2>
+    <div class="rv d1" style="margin-top:36px"><a href="#contact" class="btn btn-acc" data-top>Start the conversation <i class="arr"></i></a></div>
+  </div>
+</section>
+
+</main>
+
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a href="#home" class="logo"><span class="logo-mark">DB</span><span class="logo-t">Danny Barclay<small>Media</small></span></a>
+        <p class="body" style="margin-top:22px;max-width:36ch;font-size:15px">Clinically-trained mental coach and videographer helping motocross riders mentally &amp; spiritually — on and off the track.</p>
+        <div class="socials" style="margin-top:24px">
+          <a class="soc" href="https://www.instagram.com/dannybarclaymedia/" target="_blank" rel="noopener">IG</a>
+          <a class="soc" href="https://www.tiktok.com/@dannybarclaymedia" target="_blank" rel="noopener">TikTok</a>
+          <a class="soc" href="https://www.facebook.com/p/Danny-Barclay-Media-61552625183579/" target="_blank" rel="noopener">FB</a>
+          <a class="soc" href="https://www.linkedin.com/in/-danny-barclay/" target="_blank" rel="noopener">In</a>
+        </div>
+      </div>
+      <div><h4>Explore</h4><ul><li><a href="#media">Media Services</a></li><li><a href="#coaching">Coaching</a></li><li><a href="#podcast">Podcast</a></li><li><a href="#shop">Shop</a></li></ul></div>
+      <div><h4>Connect</h4><ul><li><a href="#ministry">Ministry</a></li><li><a href="#about">About Danny</a></li><li><a href="#contact">Partnerships</a></li><li><a href="#contact">Contact</a></li></ul></div>
+      <div><h4>Stay in the loop</h4><p class="mute" style="font-size:15px">New episodes, devotionals and shop drops.</p><form class="news" data-news><input type="email" placeholder="Email address" required aria-label="Email"><button>Join</button></form></div>
+    </div>
+    <div class="foot-mega">Danny Barclay</div>
+    <div class="foot-b"><span>© 2026 Danny Barclay Media. All rights reserved.</span><span>Media · Mental Performance · Podcast · Faith</span><span><a href="#contact">Privacy</a> · <a href="#contact">Terms</a></span></div>
+  </div>
+</footer>
+
+<div class="lb" role="dialog" aria-label="Image viewer"><img alt=""><button class="lb-x" aria-label="Close">✕</button><button class="lb-p" aria-label="Previous">←</button><button class="lb-n" aria-label="Next">→</button><div class="lb-cap"></div></div>
+<div class="modal" role="dialog"><div class="modal-in"><button class="lb-x" aria-label="Close">✕</button><div class="modal-body"></div></div></div>
+<div class="scrim"></div>
+<aside class="drawer" aria-label="Cart">
+  <div style="display:flex;justify-content:space-between;align-items:center;padding:28px;border-bottom:1px solid var(--line);position:relative"><div><div class="d d-m">Cart</div><div class="mute cart-n" style="font-size:13px">0 items</div></div><button class="lb-x" style="position:static" aria-label="Close cart">✕</button></div>
+  <div class="cart-items"></div>
+  <div style="padding:28px;border-top:1px solid var(--line);display:grid;gap:14px"><div style="display:flex;justify-content:space-between"><span class="mute">Subtotal</span><span>Calculated at checkout</span></div><button class="btn btn-acc checkout" style="justify-content:center">Secure checkout <i class="arr"></i></button><span class="note" style="text-align:center">Encrypted payment · digital delivery supported</span></div>
+</aside>
+<div class="curtain"></div>
+<div class="toast"></div>
+<script>
+(function(){
+document.documentElement.classList.add('rv-ready');
+const R=p=>(window.__resources&&window.__resources['r_'+p.replace(/^im\//,'').replace(/\W/g,'_')])||p;
+const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
+const PAGES=['home','media','coaching','podcast','shop','ministry','about','contact'];
+const TITLES={home:'Danny Barclay Media — Stories That Move People',media:'Media Services — Danny Barclay Media',coaching:'Mental Performance Coaching — Danny Barclay Media',podcast:'The Danny Barclay Podcast',shop:'Shop — Danny Barclay Media',ministry:'Ministry — Danny Barclay Media',about:'About Danny Barclay',contact:'Contact & Partnerships — Danny Barclay Media'};
+const nav=$('.nav'), curtain=$('.curtain');
+let current=null;
+
+/* ---------- reveal ---------- */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+function observe(root){if(!root)return;$$('.rv',root).forEach(el=>{el.classList.remove('in');io.observe(el)});
+  /* safety net: anything in/above viewport reveals even if IO misfires */
+  setTimeout(()=>$$('.rv:not(.in)',root).forEach(el=>{if(el.getBoundingClientRect().top<innerHeight*1.1)el.classList.add('in')}),900)}
+addEventListener('scroll',()=>{const p=$('.page.on');if(p)$$('.rv:not(.in)',p).forEach(el=>{if(el.getBoundingClientRect().top<innerHeight*.95)el.classList.add('in')})},{passive:true});
+
+/* ---------- router ---------- */
+function route(){
+  const h=(location.hash||'#home').slice(1); const [p,sub]=h.split('/');
+  const page=PAGES.includes(p)?p:'home';
+  const go=()=>{
+    $$('.page').forEach(s=>s.classList.toggle('on',s.dataset.page===page));
+    $$('.nav-links a, .mnav a.ml').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+page));
+    document.title=TITLES[page];
+    document.body.classList.remove('menu-open');
+    observe($(`.page[data-page="${page}"]`));
+    if(sub){const t=document.getElementById(page+'-'+sub); if(t) setTimeout(()=>window.scrollTo({top:t.getBoundingClientRect().top+scrollY-80,behavior:current===page?'smooth':'auto'}),current===page?0:60); }
+    else window.scrollTo(0,0);
+    current=page; try{localStorage.setItem('dbm-page',h)}catch(e){}
+    onScroll();
+  };
+  if(current && current!==page){curtain.classList.remove('go');void curtain.offsetWidth;curtain.classList.add('go');setTimeout(go,420)}
+  else go();
+}
+window.addEventListener('hashchange',route);
+if(!location.hash){try{const s=localStorage.getItem('dbm-page');if(s)history.replaceState(null,'','#'+s)}catch(e){}}
+
+/* ---------- nav ---------- */
+function onScroll(){nav.classList.toggle('solid',scrollY>40)}
+addEventListener('scroll',onScroll,{passive:true});
+$('.burger').addEventListener('click',()=>document.body.classList.toggle('menu-open'));
+$$('[data-top]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();scrollTo({top:0,behavior:'smooth'})}));
+
+/* ---------- toast ---------- */
+const toast=$('.toast');let tt;
+function say(m){toast.textContent=m;toast.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>toast.classList.remove('on'),2600)}
+
+/* ---------- lightbox ---------- */
+const lb=$('.lb'),lbImg=$('.lb img'),lbCap=$('.lb-cap');let lbList=[],lbI=0;
+function lbShow(){const el=lbList[lbI];const img=$('img',el);lbImg.src=img.src;lbImg.alt=img.alt;lbCap.textContent=(lbI+1)+' / '+lbList.length+(img.alt?'  ·  '+img.alt:'')}
+document.addEventListener('click',e=>{
+  const it=e.target.closest('.m-item:not(.proj), .reel .lbx');
+  if(it){const scope=it.closest('#pf-grid,.reel');lbList=$$(scope.id==='pf-grid'?'.m-item:not(.hide)':'.lbx',scope);lbI=lbList.indexOf(it);lbShow();lb.classList.add('on');document.body.style.overflow='hidden'}
+});
+const lbClose=()=>{lb.classList.remove('on');document.body.style.overflow=''};
+$('.lb-x').onclick=lbClose;$('.lb-p').onclick=()=>{lbI=(lbI-1+lbList.length)%lbList.length;lbShow()};$('.lb-n').onclick=()=>{lbI=(lbI+1)%lbList.length;lbShow()};
+lb.addEventListener('click',e=>{if(e.target===lb)lbClose()});
+
+/* ---------- modal ---------- */
+const modal=$('.modal'),mBody=$('.modal-body');
+function openModal(html){mBody.innerHTML=html;modal.classList.add('on');modal.scrollTop=0;document.body.style.overflow='hidden';bindPlayers(mBody)}
+function closeModal(){modal.classList.remove('on');document.body.style.overflow=''}
+$('.modal .lb-x').onclick=closeModal;modal.addEventListener('click',e=>{if(e.target===modal)closeModal()});
+addEventListener('keydown',e=>{if(e.key==='Escape'){lbClose();closeModal();closeCart()}if(lb.classList.contains('on')){if(e.key==='ArrowLeft')$('.lb-p').click();if(e.key==='ArrowRight')$('.lb-n').click()}});
+
+/* video placeholders */
+document.addEventListener('click',e=>{const v=e.target.closest('[data-video]');if(!v)return;const img=$('img',v);
+  openModal(`<div style="aspect-ratio:16/9;position:relative;background:#000"><img src="${img.src}" style="width:100%;height:100%;object-fit:cover;opacity:.35"><div style="position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:30px"><div><div class="eyebrow plain" style="justify-content:center;color:var(--accent)">Video embed</div><div class="d d-l" style="margin:14px 0">${v.dataset.video}</div><p class="mute">Vimeo / YouTube player embeds here — managed in the CMS.</p></div></div></div>`)});
+
+/* projects */
+const PROJ=[
+  {t:'Mud Season',c:'Race Day · Event Coverage',img:R('im/hero-mud.jpg'),g:[R('im/rider-mud.jpg'),R('im/mud-wide.jpg'),R('im/track-wide.jpg'),R('im/rider-corner.jpg')]},
+  {t:'Gear Story',c:'Brand · Product Storytelling',img:R('im/gloves.jpg'),g:[R('im/helmet-close.jpg'),R('im/helmet-full.jpg'),R('im/rider-dirt.jpg'),R('im/rider-jump.jpg')]}
+];
+document.addEventListener('click',e=>{const p=e.target.closest('[data-proj]');if(!p)return;const d=PROJ[+p.dataset.proj];
+  openModal(`<div class="proj-hero"><img src="${d.img}" alt=""></div><div class="proj-body"><div class="proj-meta"><div class="tag acc">Case study</div><h2 class="d d-l" style="margin:18px 0 30px">${d.t}</h2><dl><div><dt>Category</dt><dd>${d.c}</dd></div><div><dt>Client</dt><dd>Client name — placeholder</dd></div><div><dt>Deliverables</dt><dd>Stills · Edit · Social cutdowns</dd></div></dl></div><div><p class="lede">Project overview layout: the brief, the approach and the result — written per project in the CMS.</p><p class="body" style="margin-top:18px">This template shows how individual portfolio projects are presented: a hero image, project facts, narrative and a supporting gallery. Content shown is placeholder.</p><div class="proj-gal">${d.g.map(s=>`<img src="${s}" alt="">`).join('')}</div><a href="#media/inquire" class="btn btn-acc" style="margin-top:30px" onclick="document.querySelector('.modal .lb-x').click()">Let's Tell Your Story <i class="arr"></i></a></div></div>`)});
+
+/* portfolio filters */
+$$('#pf-filters .chip').forEach(b=>b.addEventListener('click',()=>{$$('#pf-filters .chip').forEach(x=>x.classList.toggle('on',x===b));const f=b.dataset.f;$$('#pf-grid .m-item').forEach(m=>m.classList.toggle('hide',f!=='all'&&m.dataset.c!==f))}));
+
+/* ---------- podcast ---------- */
+const EPS={
+  3:{n:'03',t:'Building the Future of Arenacross',g:'Bobby Snyder',img:R('im/night-jump.jpg'),tags:['Arenacross','Entrepreneurship','Rider safety'],d:"In just four years, Bobby Snyder has taken Partzilla Arenacross from a local amateur racing series to a national championship broadcast live on FOX Sports. Danny sits down with Bobby on the weekend of the series' first live FOX Sports broadcast to talk about how it all started, the vision behind it, and where he hopes to take Arenacross in the years to come.",d2:"They get into his entrepreneurial journey, rider safety, making racing more financially accessible, the $50,000 championship finale at Lincoln Trail, and creating opportunities for both amateur and professional riders — and Bobby's heart for the moto community and his desire to give back to the riders and families who make it what it is."},
+  2:{n:'02',t:"Inside the Mind of a 14-Year-Old 2X Loretta Lynn's Champion",g:'Mason Murdy',img:R('im/young-rider.jpg'),tags:['Athlete mindset','Rider development','Amateur racing'],d:"A conversation with Mason Murdy, a 14-year-old two-time Loretta Lynn's champion, about the mental side of winning at one of the biggest stages in amateur motocross.",d2:"Full episode description to be pulled from the podcast feed."},
+  1:{n:'01',t:'The Physical Side of Motocross Nobody Talks About',g:'Drew Whitehead',img:R('im/rider-mud.jpg'),tags:['Performance','Rider development'],d:"Danny and Drew Whitehead dig into the physical side of motocross — the demands of the sport that rarely get talked about.",d2:"Full episode description to be pulled from the podcast feed."}
+};
+document.addEventListener('click',e=>{const el=e.target.closest('[data-ep-open],[data-ep]');if(!el||e.target.closest('[data-video]'))return;const ep=EPS[el.dataset.epOpen||el.dataset.ep];if(!ep)return;
+  openModal(`<div class="ep-page-hero"><img src="${ep.img}" alt=""><div class="eyebrow">The Danny Barclay Podcast · Episode ${ep.n}</div><h2 class="d d-xl" style="margin:20px 0 14px;max-width:18ch">${ep.t}</h2><div class="lede mute">with ${ep.g}</div></div>
+  <div class="ep-page-body"><div><div class="player" data-player><button class="pp" aria-label="Play"></button><div class="bar"><b></b></div><div class="tm">0:00 / preview</div></div><p class="note" style="margin-top:10px">Audio/video player embed — Spotify, Apple or YouTube</p><p class="body" style="margin-top:30px;font-size:18px">${ep.d}</p><p class="body" style="margin-top:16px">${ep.d2}</p></div>
+  <div><div class="eyebrow">Topics</div><div class="chips" style="margin:14px 0 30px">${ep.tags.map(t=>`<span class="chip">${t}</span>`).join('')}</div><div class="eyebrow">Listen on</div><div class="socials" style="margin-top:14px"><a class="soc" target="_blank" rel="noopener" href="https://podcasts.apple.com/us/search?term=the%20danny%20barclay%20podcast">Apple</a><a class="soc" target="_blank" rel="noopener" href="https://open.spotify.com/episode/5Yb7b30bm45dNpWcWQx6AU">Spotify</a><a class="soc" target="_blank" rel="noopener" href="https://music.amazon.com/search/the%20danny%20barclay%20podcast">Amazon</a></div></div></div>`)});
+function bindPlayers(root){$$('[data-player]',root).forEach(p=>{if(p._b)return;p._b=1;let t=0,iv;const b=$('.bar b',p),tm=$('.tm',p),D=90;
+  $('.pp',p).onclick=()=>{p.classList.toggle('playing');if(p.classList.contains('playing')){iv=setInterval(()=>{t=Math.min(D,t+1);b.style.width=(t/D*100)+'%';tm.textContent=`${Math.floor(t/60)}:${String(t%60).padStart(2,'0')} / preview`;if(t>=D){clearInterval(iv);p.classList.remove('playing')}},1000)}else clearInterval(iv)};
+  $('.bar',p).onclick=e=>{const r=e.currentTarget.getBoundingClientRect();t=Math.round((e.clientX-r.left)/r.width*D);b.style.width=(t/D*100)+'%'}})}
+bindPlayers(document);
+const wave=$('#wave');if(wave){for(let i=0;i<64;i++){const s=document.createElement('i');s.style.animationDelay=(-Math.random()*1.2)+'s';s.style.animationDuration=(0.8+Math.random()*0.9)+'s';wave.appendChild(s)}}
+
+/* ---------- shop ---------- */
+const PROD={
+  book:{img:R('im/p-book.jpg'),t:'Book Title',c:'Books',v:['Paperback','Hardcover','eBook'],vl:'Format'},
+  journal:{img:R('im/p-journal.jpg'),t:'Mental Performance Journal',c:'Journals',v:['Standard','Rider edition'],vl:'Edition'},
+  tee:{img:R('im/p-tees.jpg'),t:'DBM Tee',c:'Apparel',v:['S','M','L','XL','XXL'],vl:'Size'},
+  hoodie:{img:R('im/p-hoodie.jpg'),t:'DBM Hoodie',c:'Apparel',v:['S','M','L','XL','XXL'],vl:'Size'},
+  hat:{img:R('im/p-apparel.jpg'),t:'Branded Hat',c:'Merch',v:['One size'],vl:'Size'},
+  sticker:{img:R('im/helmet-close.jpg'),t:'Sticker Pack',c:'Merch',v:['Standard'],vl:'Pack'},
+  digital:{img:R('im/p-digital.jpg'),t:'Digital Resource',c:'Digital',v:['PDF download'],vl:'Format',dig:1},
+  course:{img:R('im/filming-wide.jpg'),t:'Online Course',c:'Courses',v:['Waitlist'],vl:'Access',dig:1}
+};
+let cart=[];try{cart=JSON.parse(localStorage.getItem('dbm-cart')||'[]')}catch(e){}
+const drawer=$('.drawer'),scrim=$('.scrim');
+function openCart(){renderCart();drawer.classList.add('on');scrim.classList.add('on')}
+function closeCart(){drawer.classList.remove('on');scrim.classList.remove('on')}
+$('.cart-btn').onclick=openCart;scrim.onclick=closeCart;$('.drawer .lb-x').onclick=closeCart;
+function renderCart(){const n=cart.reduce((a,b)=>a+b.q,0);const c=$('.cart-count');c.textContent=n;c.classList.toggle('show',n>0);
+  try{localStorage.setItem('dbm-cart',JSON.stringify(cart))}catch(e){}
+  $('.cart-items').innerHTML=cart.length?cart.map((it,i)=>`<div class="ci"><div class="ph"><span style="font-size:9px">Photo</span></div><div><h5>${it.t}</h5><div class="v">${it.v} · Qty ${it.q}</div></div><button class="rm" data-rm="${i}">Remove</button></div>`).join(''):`<div style="padding:60px 0;text-align:center"><div class="d d-m">Cart is empty</div><p class="mute" style="margin-top:10px">Browse the shop to add items.</p></div>`;
+  $('.cart-n').textContent=n+' item'+(n===1?'':'s');
+  $$('[data-rm]').forEach(b=>b.onclick=()=>{cart.splice(+b.dataset.rm,1);renderCart()})}
+renderCart();
+$('.checkout').onclick=()=>{if(!cart.length)return say('Your cart is empty');say('Secure checkout — connects to Shopify / WooCommerce')};
+document.addEventListener('click',e=>{const el=e.target.closest('[data-pdp]');if(!el)return;const p=PROD[el.dataset.pdp];
+  openModal(`<div class="pdp"><div class="gal"><div class="ph"><img class="pimg" src="${p.img}" alt="${p.t}"></div><div class="thumbs">${[0,1,2,3].map(i=>`<div class="ph"><img class="pimg" src="${p.img}" alt="" style="object-position:${['50% 50%','20% 30%','80% 70%','50% 20%'][i]};transform:scale(${1+i*.25})"></div>`).join('')}</div></div>
+  <div class="info"><div><div class="eyebrow">${p.c}</div><h2 class="d d-l" style="margin:16px 0 10px">${p.t}</h2><div class="mute">Price to be announced</div></div>
+  <p class="body">Product description placeholder — details, materials and what's included will be supplied with the real product.</p>
+  <div><div class="opt-label"><span>${p.vl}</span>${p.dig?'<span class="acc">Instant digital delivery</span>':'<span>Inventory synced</span>'}</div><div class="chips" data-single id="pdp-v">${p.v.map((v,i)=>`<button type="button" class="chip ${i===0?'on':''}">${v}</button>`).join('')}</div></div>
+  <div style="display:flex;gap:12px;flex-wrap:wrap"><div class="qty"><button type="button" id="q-m">−</button><span id="q-v">1</span><button type="button" id="q-p">+</button></div><button class="btn btn-acc" id="add-cart" style="flex:1;justify-content:center">Add to cart <i class="arr"></i></button></div>
+  <div class="rule"></div><div class="note">Secure checkout · ${p.dig?'Download link emailed after purchase':'Shipping details at checkout'}</div></div></div>`);
+  bindChips(mBody);let q=1;$('#q-m').onclick=()=>{q=Math.max(1,q-1);$('#q-v').textContent=q};$('#q-p').onclick=()=>{q++;$('#q-v').textContent=q};
+  $('#add-cart').onclick=()=>{const v=$('#pdp-v .chip.on').textContent;const ex=cart.find(c=>c.t===p.t&&c.v===v);ex?ex.q+=q:cart.push({t:p.t,v,q});renderCart();closeModal();say(p.t+' added to cart');setTimeout(openCart,300)}
+});
+function filterShop(c){$$('#cat-tabs button').forEach(b=>b.classList.toggle('on',b.dataset.c===c));let n=0;$$('#p-grid .p-card').forEach(p=>{const h=c!=='all'&&p.dataset.c!==c;p.classList.toggle('hide',h);if(!h){n++;p.classList.add('in')}});$('#p-count').textContent=n+' item'+(n===1?'':'s')}
+$$('#cat-tabs button').forEach(b=>b.onclick=()=>filterShop(b.dataset.c));
+$$('[data-cat-jump]').forEach(b=>b.onclick=()=>{filterShop(b.dataset.catJump);const g=$('#p-grid');scrollTo({top:g.getBoundingClientRect().top+scrollY-170,behavior:'smooth'})});
+
+/* ---------- forms + chips ---------- */
+function bindChips(root){$$('[data-multi] .chip',root).forEach(c=>c.onclick=()=>c.classList.toggle('on'));
+  $$('[data-single]',root).forEach(g=>$$('button',g).forEach(c=>c.onclick=()=>$$('button',g).forEach(x=>x.classList.toggle('on',x===c))))}
+bindChips(document);
+$$('[data-form]').forEach(f=>f.addEventListener('submit',e=>{e.preventDefault();f.closest('.form-box').classList.add('form-done')}));
+$$('[data-news]').forEach(f=>f.addEventListener('submit',e=>{e.preventDefault();f.reset();say("You're on the list")}));
+/* contact type switching */
+const ctSel=$('#ct-cat');
+function setCt(t){ctSel.value=t;$$('#ct-types .ct-type').forEach(x=>x.classList.toggle('on',x.dataset.t===t));$$('.ct-extra').forEach(x=>x.classList.toggle('on',x.dataset.x===t))}
+if(ctSel){ctSel.onchange=()=>setCt(ctSel.value);$$('#ct-types .ct-type').forEach(x=>x.onclick=()=>setCt(x.dataset.t))}
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#contact"]');if(!a)return;const m=a.textContent.toLowerCase();if(m.includes('guest'))setCt('podcast');else if(m.includes('speak'))setCt('speaking');else if(m.includes('prayer')||m.includes('involved'))setCt('speaking')});
+
+route();
+})();
+
+</script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"4edd5f8ec12a48cfa682ab8261b80a79","spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>

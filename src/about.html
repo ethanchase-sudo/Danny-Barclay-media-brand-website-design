@@ -1,0 +1,99 @@
+<style>
+.ab-hero{position:relative;min-height:100vh;display:grid;grid-template-columns:7fr 5fr;padding-top:78px}
+.ab-hero .t{padding:90px var(--pad) 60px;display:flex;flex-direction:column;justify-content:flex-end}
+.ab-hero .pt{position:relative}
+.ab-hero .pt image-slot{position:absolute;inset:0;width:100%;height:100%}
+.ab-name{font-size:clamp(90px,16vw,280px);line-height:.78}
+.ab-name span{display:block}
+.ab-name .o{color:transparent;-webkit-text-stroke:1.5px var(--paper)}
+@media(max-width:900px){.ab-hero{grid-template-columns:1fr}.ab-hero .pt{height:560px}}
+.ab-story{display:grid;grid-template-columns:3fr 9fr;gap:40px}
+.ab-story .side{position:sticky;top:120px;align-self:start}
+.ab-story .drop::first-letter{font-family:var(--display);font-weight:900;font-size:5.4em;float:left;line-height:.8;margin:6px 14px 0 0;color:var(--accent)}
+@media(max-width:900px){.ab-story{grid-template-columns:1fr}.ab-story .side{position:static}}
+.tl{position:relative;margin-top:60px}
+.tl::before{content:"";position:absolute;left:0;right:0;top:34px;height:1px;background:var(--line-2)}
+.tl-row{display:grid;grid-template-columns:repeat(5,1fr);gap:24px}
+.tl-i{position:relative;padding-top:70px}
+.tl-i::before{content:"";position:absolute;top:28px;left:0;width:13px;height:13px;background:var(--ink);border:1.5px solid var(--accent);transform:rotate(45deg)}
+.tl-i.on::before{background:var(--accent)}
+.tl-i .yr{font-family:var(--display);font-weight:800;font-size:15px;letter-spacing:.14em;color:var(--accent);position:absolute;top:0;left:0}
+.tl-i h4{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:26px;line-height:1;margin-bottom:10px}
+.tl-i p{font-size:15px;color:var(--mute)}
+@media(max-width:900px){.tl::before{left:6px;right:auto;top:0;bottom:0;width:1px;height:auto}.tl-row{grid-template-columns:1fr}.tl-i{padding:0 0 0 40px}.tl-i::before{top:4px;left:0}.tl-i .yr{position:static;display:block;margin-bottom:8px}}
+.chap{display:grid;grid-template-columns:1fr 1fr;min-height:640px}
+.chap .im{position:relative;overflow:hidden}
+.chap .im img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.chap .tx{padding:clamp(48px,7vw,110px) var(--pad);display:flex;flex-direction:column;justify-content:center}
+.chap.rev .im{order:2}
+@media(max-width:900px){.chap{grid-template-columns:1fr}.chap .im{height:380px}.chap.rev .im{order:0}}
+.values{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--line);margin-top:56px}
+.values>div{padding:40px 30px 40px 0;border-right:1px solid var(--line);margin-right:30px}
+.values>div:last-child{border:0;margin:0}
+.values h4{font-family:var(--display);font-weight:900;text-transform:uppercase;font-size:clamp(40px,4vw,64px);line-height:.85;margin:16px 0 14px}
+@media(max-width:900px){.values{grid-template-columns:1fr 1fr}.values>div{border:0}}
+</style>
+
+<section class="ab-hero" data-screen-label="About Hero">
+  <div class="t">
+    <div class="crumb">Danny Barclay Media <b>/</b> About</div>
+    <h1 class="d ab-name rv"><span>Danny</span><span class="o">Barclay</span></h1>
+    <p class="lede rv d1" style="margin-top:40px">Clinically-trained mental coach. Videographer. Podcast host. Follower of Jesus. Helping motocross riders mentally &amp; spiritually — on and off the track.</p>
+    <div class="cred rv d2" style="display:flex;gap:10px;flex-wrap:wrap;margin-top:24px"><span class="tag">MA</span><span class="tag">LCPA</span><span class="tag">IMHP</span></div>
+  </div>
+  <div class="pt rv img-rv"><image-slot id="about-portrait" shape="rect" placeholder="Large professional portrait of Danny"></image-slot></div>
+</section>
+
+<section class="sec" data-screen-label="About Story">
+  <div class="wrap ab-story">
+    <div class="side"><div class="eyebrow">The story</div></div>
+    <div>
+      <p class="d d-l rv" style="max-width:20ch">Two callings. One track. <span class="acc">A life built around the rider.</span></p>
+      <div style="columns:2 320px;column-gap:50px;margin-top:50px" class="rv d1">
+        <p class="body drop">Danny Barclay is a clinically-trained therapist and videographer who found his place where those two worlds meet: the motocross community. Through Danny Barclay Media he captures the sport on camera, coaches riders through the mental side of racing and hosts conversations with the people who shape it.</p>
+        <p class="body" style="margin-top:18px">His personal story — how he came to motocross, his professional path and his faith journey — will be told here in his own words. <span class="mute">[Biography content to be supplied and verified by Danny. Nothing has been invented on this page.]</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec-tight" data-screen-label="About Timeline" style="border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="eyebrow rv">The journey</div>
+    <div class="tl rv d1"><div class="tl-row">
+      <div class="tl-i"><span class="yr">YEAR</span><h4>Education</h4><p>Master's degree &amp; clinical training — details to be supplied.</p></div>
+      <div class="tl-i"><span class="yr">YEAR</span><h4>Therapist</h4><p>Licensed clinical practice (LCPA) — details to be supplied.</p></div>
+      <div class="tl-i"><span class="yr">YEAR</span><h4>Behind the lens</h4><p>Starting in photo &amp; video — details to be supplied.</p></div>
+      <div class="tl-i"><span class="yr">YEAR</span><h4>Danny Barclay Media</h4><p>Media, coaching &amp; ministry come together.</p></div>
+      <div class="tl-i on"><span class="yr">NOW</span><h4>The Podcast</h4><p>The Danny Barclay Podcast launches — Ep. 1–3 released.</p></div>
+    </div></div>
+    <p class="note" style="margin-top:30px">Timeline dates and milestones to be confirmed by Danny.</p>
+  </div>
+</section>
+
+<section class="chap" data-screen-label="About Media">
+  <div class="im img-rv rv"><img src="img/filming-tall.jpg" alt="Videographer filming at sunset"></div>
+  <div class="tx"><span class="num rv">Chapter 01</span><h2 class="d d-l rv d1" style="margin:16px 0 22px">The storyteller</h2><p class="body rv d2">Danny's media work grew from a love of the sport and the people in it — photography and film that tell the story behind the result. <span class="mute">[Media journey details to be supplied.]</span></p><div class="rv d3" style="margin-top:28px"><a href="#media" class="link">See the work →</a></div></div>
+</section>
+<section class="chap rev light" data-screen-label="About Coaching">
+  <div class="im img-rv rv"><img src="img/helmet-full.jpg" alt="Rider in helmet"></div>
+  <div class="tx"><span class="num rv">Chapter 02</span><h2 class="d d-l rv d1" style="margin:16px 0 22px">The coach</h2><p class="body rv d2">As a clinically-trained mental coach (MA, LCPA, IMHP), Danny brings therapeutic understanding to athletic performance — identity, pressure, resilience and growth. <span style="color:#7a746c">[Coaching background details to be supplied.]</span></p><div class="rv d3" style="margin-top:28px"><a href="#coaching" class="link">Explore coaching →</a></div></div>
+</section>
+<section class="chap" data-screen-label="About Faith">
+  <div class="im img-rv rv"><img src="img/bible-lamp.jpg" alt="Bible under lamp light"></div>
+  <div class="tx"><span class="num rv">Chapter 03</span><h2 class="d d-l rv d1" style="margin:16px 0 22px">The mission</h2><p class="body rv d2">Faith is the why behind all of it — serving riders and families in the motocross community spiritually as well as mentally. <span class="mute">[Ministry mission details to be supplied.]</span></p><div class="rv d3" style="margin-top:28px"><a href="#ministry" class="link">The ministry →</a></div></div>
+</section>
+
+<section class="sec" data-screen-label="About Values">
+  <div class="wrap">
+    <div class="eyebrow rv">Values &amp; vision</div>
+    <h2 class="d d-xl rv d1" style="margin-top:22px;max-width:16ch">What Danny stands for.</h2>
+    <div class="values">
+      <div class="rv"><span class="num">01</span><h4>People<br>first</h4><p class="body" style="font-size:15px">The rider matters more than the result.</p></div>
+      <div class="rv d1"><span class="num">02</span><h4>Honest<br>stories</h4><p class="body" style="font-size:15px">Real moments over manufactured hype.</p></div>
+      <div class="rv d2"><span class="num">03</span><h4>Whole<br>athlete</h4><p class="body" style="font-size:15px">Mind, body and spirit — on and off the track.</p></div>
+      <div class="rv d3"><span class="num">04</span><h4>Faith<br>forward</h4><p class="body" style="font-size:15px">A mission rooted in something bigger.</p></div>
+    </div>
+    <p class="note" style="margin-top:24px">Draft values — refine with Danny.</p>
+  </div>
+</section>

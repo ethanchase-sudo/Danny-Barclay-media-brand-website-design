@@ -1,0 +1,115 @@
+<style>
+.sh-hero{padding:170px 0 60px;background:var(--paper);color:var(--ink)}
+.sh-hero .crumb{color:#7a746c}
+.sh-top{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap}
+.sh-feat{display:grid;grid-template-columns:1.4fr 1fr;gap:20px;margin-top:60px}
+.sh-feat .ph{min-height:520px}
+.sh-feat .side{display:grid;gap:20px}
+.sh-feat .side .ph{min-height:0}
+.sh-feat .ov{position:relative}
+.sh-feat .ov .lab{position:absolute;left:24px;bottom:24px;right:24px;display:flex;justify-content:space-between;align-items:flex-end}
+@media(max-width:900px){.sh-feat{grid-template-columns:1fr}.sh-feat .ph{min-height:340px}.sh-feat .side .ph{min-height:220px}}
+.shop-bar{position:sticky;top:78px;z-index:5;background:rgba(242,238,232,.92);backdrop-filter:blur(12px);border-bottom:1px solid rgba(13,12,11,.12)}
+.shop-bar .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;height:72px;overflow-x:auto}
+.cat-tabs{display:flex;gap:4px}
+.cat-tabs button{padding:10px 14px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;font-weight:500;color:#5a554e;white-space:nowrap;position:relative}
+.cat-tabs button.on{color:var(--ink)}
+.cat-tabs button.on::after{content:"";position:absolute;left:14px;right:14px;bottom:2px;height:2px;background:var(--accent)}
+.p-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:40px 20px;padding:50px 0 0}
+.p-card{cursor:pointer}
+.p-card .ph{aspect-ratio:4/5;transition:transform .6s var(--ease)}
+.p-card:hover .ph{transform:translateY(-6px)}
+.p-card .ph .qa{position:absolute;left:12px;right:12px;bottom:12px;height:46px;background:var(--ink);color:var(--paper);font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;display:grid;place-items:center;opacity:0;transform:translateY(10px);transition:all .35s var(--ease)}
+.p-card:hover .qa{opacity:1;transform:none}
+.p-card .ph .badge{position:absolute;top:12px;left:12px;font-size:10px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;padding:5px 8px;background:var(--ink);color:var(--paper)}
+.p-card .meta{display:flex;justify-content:space-between;gap:12px;margin-top:16px;align-items:baseline}
+.p-card h4{font-family:var(--display);font-weight:700;text-transform:uppercase;font-size:22px;line-height:1}
+.p-card .cat{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#7a746c;margin-top:6px}
+.p-card .pr{font-size:14px;color:#5a554e;white-space:nowrap}
+.p-card.hide{display:none}
+@media(max-width:1000px){.p-grid{grid-template-columns:repeat(2,1fr)}}
+.future{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:90px;background:var(--ink);color:var(--paper)}
+.future .t{padding:clamp(36px,5vw,80px)}
+.future img{width:100%;height:100%;object-fit:cover;min-height:380px}
+@media(max-width:900px){.future{grid-template-columns:1fr}}
+.trust{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;padding:60px 0;border-top:1px solid rgba(13,12,11,.12);margin-top:90px}
+.trust b{display:block;font-family:var(--display);text-transform:uppercase;font-size:20px;margin-bottom:6px}
+.trust span{font-size:14px;color:#5a554e}
+@media(max-width:800px){.trust{grid-template-columns:1fr 1fr}}
+/* product modal */
+.pdp{display:grid;grid-template-columns:1.1fr 1fr}
+.pdp .gal{display:grid;gap:8px;padding:8px}
+.pdp .gal .ph:first-child{aspect-ratio:1}
+.pdp .gal .thumbs{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.pdp .gal .thumbs .ph{aspect-ratio:1}
+.pdp .info{padding:clamp(28px,4vw,56px);display:flex;flex-direction:column;gap:24px}
+.opt-label{font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;color:var(--mute);margin-bottom:10px;display:flex;justify-content:space-between}
+.qty{display:inline-flex;border:1px solid var(--line-2);height:54px}
+.qty button{width:46px;font-size:18px}.qty span{width:40px;display:grid;place-items:center}
+@media(max-width:800px){.pdp{grid-template-columns:1fr}}
+.cart-items{flex:1;overflow:auto;padding:0 28px}
+.ci{display:grid;grid-template-columns:72px 1fr auto;gap:16px;padding:20px 0;border-bottom:1px solid var(--line);align-items:center}
+.ci .ph{width:72px;height:88px}
+.ci h5{font-family:var(--display);text-transform:uppercase;font-size:18px;line-height:1}
+.ci .v{font-size:13px;color:var(--mute);margin-top:4px}
+.ci .rm{font-size:12px;color:var(--mute);text-decoration:underline}
+</style>
+
+<section class="sh-hero" data-screen-label="Shop Hero">
+  <div class="wrap">
+    <div class="crumb">Danny Barclay Media <b>/</b> Shop</div>
+    <div class="sh-top">
+      <h1 class="d d-xxl rv">The<br>Shop</h1>
+      <p class="lede rv d1" style="color:#3d3a36;max-width:34ch">Books, journals, apparel and resources built to support the whole rider — mind, body and spirit.</p>
+    </div>
+    <div class="sh-feat">
+      <div class="ph ov rv"><span>Hero product photography<br>Featured release</span><div class="lab"><div><div class="eyebrow plain" style="color:var(--accent)">Featured</div><div class="d d-m">Mental Performance Journal</div></div><button class="btn btn-ghost" data-pdp="journal" style="background:var(--paper)">View <i class="arr"></i></button></div></div>
+      <div class="side">
+        <div class="ph ov rv d1"><span>Apparel lifestyle shot</span><div class="lab"><div class="d d-s">Apparel</div><button class="link" data-cat-jump="apparel">Shop →</button></div></div>
+        <div class="ph ov rv d2"><span>Book cover / flat-lay</span><div class="lab"><div class="d d-s">Books</div><button class="link" data-cat-jump="books">Shop →</button></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="shop-bar light">
+  <div class="wrap">
+    <div class="cat-tabs" id="cat-tabs">
+      <button class="on" data-c="all">All</button><button data-c="books">Books</button><button data-c="journals">Journals</button><button data-c="apparel">Apparel</button><button data-c="merch">Merch</button><button data-c="digital">Digital</button><button data-c="courses">Courses</button>
+    </div>
+    <span class="note" style="white-space:nowrap" id="p-count">8 items</span>
+  </div>
+</div>
+
+<section class="light" style="padding-bottom:90px" data-screen-label="Shop Grid">
+  <div class="wrap">
+    <div class="p-grid" id="p-grid">
+      <div class="p-card rv" data-c="books" data-pdp="book"><div class="ph"><span>Product photo<br>Book</span><span class="badge">Coming soon</span><div class="qa">Quick view</div></div><div class="meta"><div><h4>Book Title</h4><div class="cat">Books</div></div><span class="pr">Price TBA</span></div></div>
+      <div class="p-card rv d1" data-c="journals" data-pdp="journal"><div class="ph"><span>Product photo<br>Journal</span><div class="qa">Quick view</div></div><div class="meta"><div><h4>Performance Journal</h4><div class="cat">Journals</div></div><span class="pr">Price TBA</span></div></div>
+      <div class="p-card rv d2" data-c="apparel" data-pdp="tee"><div class="ph"><span>Product photo<br>Tee</span><div class="qa">Quick view</div></div><div class="meta"><div><h4>DBM Tee</h4><div class="cat">Apparel</div></div><span class="pr">Price TBA</span></div></div>
+      <div class="p-card rv d3" data-c="apparel" data-pdp="hoodie"><div class="ph"><span>Product photo<br>Hoodie</span><div class="qa">Quick view</div></div><div class="meta"><div><h4>DBM Hoodie</h4><div class="cat">Apparel</div></div><span class="pr">Price TBA</span></div></div>
+      <div class="p-card rv" data-c="merch" data-pdp="hat"><div class="ph"><span>Product photo<br>Hat</span><div class="qa">Quick view</div></div><div class="meta"><div><h4>Branded Hat</h4><div class="cat">Merch</div></div><span class="pr">Price TBA</span></div></div>
+      <div class="p-card rv d1" data-c="merch" data-pdp="sticker"><div class="ph"><span>Product photo<br>Sticker pack</span><div class="qa">Quick view</div></div><div class="meta"><div><h4>Sticker Pack</h4><div class="cat">Merch</div></div><span class="pr">Price TBA</span></div></div>
+      <div class="p-card rv d2" data-c="digital" data-pdp="digital"><div class="ph"><span>Digital resource<br>Cover mockup</span><span class="badge">Instant download</span><div class="qa">Quick view</div></div><div class="meta"><div><h4>Digital Resource</h4><div class="cat">Digital</div></div><span class="pr">Price TBA</span></div></div>
+      <div class="p-card rv d3" data-c="courses" data-pdp="course"><div class="ph"><span>Course artwork</span><span class="badge">Future</span><div class="qa">Quick view</div></div><div class="meta"><div><h4>Online Course</h4><div class="cat">Courses</div></div><span class="pr">Coming soon</span></div></div>
+    </div>
+    <p class="note" style="margin-top:30px;color:#7a746c">Sample placeholders only — product names, prices and availability to be supplied. Variations, inventory and digital delivery handled by the e-commerce platform.</p>
+
+    <div class="future rv">
+      <img src="img/filming-wide.jpg" alt="">
+      <div class="t">
+        <div class="eyebrow">Coming next</div>
+        <h2 class="d d-l" style="margin:20px 0">Courses &amp; education</h2>
+        <p class="body">The store is built to grow into online courses and educational resources for riders, parents and coaches. Join the list to hear first.</p>
+        <form class="news" data-news style="max-width:420px;margin-top:30px"><input type="email" placeholder="Email address" required aria-label="Email"><button>Notify me</button></form>
+      </div>
+    </div>
+
+    <div class="trust">
+      <div><b>Secure checkout</b><span>Encrypted payments</span></div>
+      <div><b>Digital delivery</b><span>Instant downloads</span></div>
+      <div><b>Shipping</b><span>Details to be confirmed</span></div>
+      <div><b>Support</b><span>Real humans, real replies</span></div>
+    </div>
+  </div>
+</section>

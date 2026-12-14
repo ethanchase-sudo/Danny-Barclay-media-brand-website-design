@@ -1,0 +1,165 @@
+<style>
+.ph-hero{position:relative;min-height:88vh;display:flex;align-items:flex-end;overflow:hidden;padding:160px 0 70px}
+.ph-hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ph-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,12,11,.5),rgba(13,12,11,.2) 40%,rgba(13,12,11,.95))}
+.ph-hero .wrap{position:relative;z-index:1;width:100%}
+.crumb{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--mute);display:flex;gap:10px;margin-bottom:24px}
+.crumb b{color:var(--accent);font-weight:600}
+.svc-list{border-top:1px solid var(--line)}
+.svc{display:grid;grid-template-columns:80px 1.2fr 2fr 220px;gap:30px;align-items:center;padding:30px 0;border-bottom:1px solid var(--line);position:relative;transition:background .4s}
+.svc h3{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:clamp(26px,2.6vw,40px);line-height:.95;transition:color .3s,transform .4s var(--ease)}
+.svc p{color:var(--mute);font-size:15px}
+.svc .thumb{height:120px;overflow:hidden;opacity:0;transform:scale(.92);transition:all .5s var(--ease)}
+.svc .thumb img{width:100%;height:100%;object-fit:cover}
+.svc:hover h3{color:var(--accent);transform:translateX(8px)}
+.svc:hover .thumb{opacity:1;transform:none}
+@media(max-width:900px){.svc{grid-template-columns:50px 1fr}.svc p{grid-column:2}.svc .thumb{display:none}}
+
+.big-vid{display:grid;grid-template-columns:2fr 1fr;gap:14px}
+.big-vid .vid{aspect-ratio:16/9}
+.big-vid .side{display:grid;gap:14px}
+.big-vid .side .vid{aspect-ratio:auto}
+.big-vid img{width:100%;height:100%;object-fit:cover}
+@media(max-width:900px){.big-vid{grid-template-columns:1fr}.big-vid .side{grid-template-columns:1fr 1fr}.big-vid .side .vid{aspect-ratio:16/10}}
+
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:40px 0 34px}
+.masonry{columns:3 320px;column-gap:14px}
+.m-item{break-inside:avoid;margin-bottom:14px;position:relative;overflow:hidden;cursor:zoom-in;transition:opacity .4s,transform .4s var(--ease)}
+.m-item img{width:100%;transition:transform 1.2s var(--ease)}
+.m-item .ph{width:100%}
+.m-item:hover img{transform:scale(1.05)}
+.m-item .m-cap{position:absolute;left:0;right:0;bottom:0;padding:18px;background:linear-gradient(transparent,rgba(0,0,0,.8));display:flex;justify-content:space-between;align-items:end;opacity:0;transform:translateY(10px);transition:all .4s var(--ease)}
+.m-item:hover .m-cap{opacity:1;transform:none}
+.m-item.hide{display:none}
+.m-item.proj{cursor:pointer}
+.m-item.proj::before{content:"Case study";position:absolute;top:14px;left:14px;z-index:2;font-size:10px;letter-spacing:.18em;text-transform:uppercase;font-weight:700;background:var(--accent);color:#120c08;padding:6px 9px}
+
+.process{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid rgba(13,12,11,.14)}
+.process>div{padding:34px 28px 10px 0;border-right:1px solid rgba(13,12,11,.14);margin-right:28px}
+.process>div:last-child{border:0}
+.process h4{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:32px;margin:16px 0 10px}
+@media(max-width:900px){.process{grid-template-columns:1fr 1fr}.process>div{border:0}}
+
+.inq{display:grid;grid-template-columns:5fr 7fr;gap:clamp(40px,6vw,100px)}
+@media(max-width:900px){.inq{grid-template-columns:1fr}.form{grid-template-columns:1fr}}
+/* project modal */
+.proj-hero{aspect-ratio:21/9;position:relative;overflow:hidden}
+.proj-hero img{width:100%;height:100%;object-fit:cover}
+.proj-body{padding:clamp(28px,4vw,60px);display:grid;grid-template-columns:1fr 2fr;gap:50px}
+.proj-meta dl{display:grid;gap:18px}
+.proj-meta dt{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute)}
+.proj-meta dd{font-size:16px;margin-top:4px}
+.proj-gal{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:30px}
+.proj-gal img{aspect-ratio:4/3;object-fit:cover;width:100%}
+@media(max-width:800px){.proj-body{grid-template-columns:1fr}}
+</style>
+
+<section class="ph-hero" data-screen-label="Media Hero">
+  <img src="img/track-wide.jpg" alt="Riders on a dirt track">
+  <div class="wrap">
+    <div class="crumb">Danny Barclay Media <b>/</b> Media Services</div>
+    <h1 class="d d-xxl rv">Every rider<br>has a <span class="serif it acc">story.</span></h1>
+    <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap;margin-top:34px">
+      <p class="lede rv d1">Photography, film and content for athletes, teams, brands and businesses — shot by someone who understands the sport from the inside.</p>
+      <a href="#media/inquire" class="btn btn-acc rv d2">Let's Tell Your Story <i class="arr"></i></a>
+    </div>
+  </div>
+</section>
+
+<section class="sec" data-screen-label="Media Services">
+  <div class="wrap">
+    <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap;margin-bottom:50px">
+      <div><div class="eyebrow rv">Services</div><h2 class="d d-xl rv d1" style="margin-top:22px">What we make</h2></div>
+      <p class="body rv d2" style="max-width:36ch">Single-day shoots to full-season partnerships.</p>
+    </div>
+    <div class="svc-list">
+      <div class="svc rv"><span class="num">01</span><h3>Professional Photography</h3><p>Race-day action, portraits, product and paddock — editorial-grade stills.</p><div class="thumb"><img src="img/rider-jump.jpg" alt=""></div></div>
+      <div class="svc rv"><span class="num">02</span><h3>Videography &amp; Event Coverage</h3><p>Cinematic films, recaps and live-event coverage from gate drop to podium.</p><div class="thumb"><img src="img/filming-wide.jpg" alt=""></div></div>
+      <div class="svc rv"><span class="num">03</span><h3>Athlete &amp; Team Media</h3><p>Rider profiles, season stories and team content that builds a following.</p><div class="thumb"><img src="img/helmet-close.jpg" alt=""></div></div>
+      <div class="svc rv"><span class="num">04</span><h3>Brand Storytelling</h3><p>Documentary-style brand films that show the people and purpose behind the product.</p><div class="thumb"><img src="img/gloves.jpg" alt=""></div></div>
+      <div class="svc rv"><span class="num">05</span><h3>Social Content Creation</h3><p>Vertical-first edits, reels and photo sets built for Instagram, TikTok and YouTube.</p><div class="thumb"><img src="img/night-jump.jpg" alt=""></div></div>
+      <div class="svc rv"><span class="num">06</span><h3>Business &amp; Commercial Media</h3><p>Commercial shoots, promos and event media for businesses on and off the track.</p><div class="thumb"><img src="img/studio.jpg" alt=""></div></div>
+      <div class="svc rv"><span class="num">07</span><h3>Ongoing Content Partnerships</h3><p>A monthly or seasonal retainer — a consistent creative partner, not a one-off vendor.</p><div class="thumb"><img src="img/mud-wide.jpg" alt=""></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec-tight" data-screen-label="Media Films" style="background:#000">
+  <div class="wrap">
+    <div class="eyebrow rv" style="margin-bottom:30px">Films</div>
+    <div class="big-vid">
+      <div class="vid rv img-rv" data-video="Showreel"><img src="img/mud-bike.jpg" alt=""><div class="play"></div><div class="vid-meta"><div><div class="tag acc">Showreel</div><div class="d d-m" style="margin-top:12px">Danny Barclay Media — Reel</div></div><span class="mute" style="font-size:13px">Video placeholder</span></div></div>
+      <div class="side">
+        <div class="vid rv img-rv d1" data-video="Event Coverage"><img src="img/night-jump.jpg" alt=""><div class="play" style="width:56px;height:56px"></div><div class="vid-meta"><div class="tag">Event coverage</div></div></div>
+        <div class="vid rv img-rv d2" data-video="Rider Profile"><img src="img/rider-corner.jpg" alt=""><div class="play" style="width:56px;height:56px"></div><div class="vid-meta"><div class="tag">Rider profile</div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" data-screen-label="Media Portfolio">
+  <div class="wrap">
+    <div class="eyebrow rv">Portfolio</div>
+    <h2 class="d d-xl rv d1" style="margin-top:22px">The Archive</h2>
+    <div class="filters chips" id="pf-filters">
+      <button class="chip on" data-f="all">All</button>
+      <button class="chip" data-f="race">Race Day</button>
+      <button class="chip" data-f="athlete">Athletes</button>
+      <button class="chip" data-f="brand">Brand</button>
+      <button class="chip" data-f="bts">Behind the Scenes</button>
+    </div>
+    <div class="masonry" id="pf-grid">
+      <div class="m-item proj" data-c="race" data-proj="0"><img src="img/hero-mud.jpg" alt="Race battle in the mud"><div class="m-cap"><span class="d d-s">Mud Season</span><span class="tag">Race Day</span></div></div>
+      <div class="m-item" data-c="athlete"><img src="img/young-rider.jpg" alt="Young rider portrait"><div class="m-cap"><span class="d d-s">Next Generation</span><span class="tag">Athletes</span></div></div>
+      <div class="m-item" data-c="race"><img src="img/night-jump.jpg" alt="Night jump"><div class="m-cap"><span class="d d-s">Under the Lights</span><span class="tag">Race Day</span></div></div>
+      <div class="m-item proj" data-c="brand" data-proj="1"><img src="img/gloves.jpg" alt="Gloves detail"><div class="m-cap"><span class="d d-s">Gear Story</span><span class="tag">Brand</span></div></div>
+      <div class="m-item" data-c="bts"><img src="img/filming-tall.jpg" alt="Filming at sunset"><div class="m-cap"><span class="d d-s">Golden Hour</span><span class="tag">BTS</span></div></div>
+      <div class="m-item" data-c="race"><img src="img/rider-jump.jpg" alt="Rider jumping"><div class="m-cap"><span class="d d-s">Airtime</span><span class="tag">Race Day</span></div></div>
+      <div class="m-item" data-c="athlete"><img src="img/helmet-full.jpg" alt="Helmet"><div class="m-cap"><span class="d d-s">Focus</span><span class="tag">Athletes</span></div></div>
+      <div class="m-item" data-c="race"><img src="img/rider-mud.jpg" alt="Rider in mud"><div class="m-cap"><span class="d d-s">Grit</span><span class="tag">Race Day</span></div></div>
+      <div class="m-item" data-c="bts"><img src="img/studio.jpg" alt="Studio"><div class="m-cap"><span class="d d-s">In Studio</span><span class="tag">BTS</span></div></div>
+      <div class="m-item" data-c="athlete"><img src="img/rider-dirt.jpg" alt="Rider"><div class="m-cap"><span class="d d-s">Practice Day</span><span class="tag">Athletes</span></div></div>
+      <div class="m-item" data-c="brand"><img src="img/helmet-close.jpg" alt="Helmet close"><div class="m-cap"><span class="d d-s">Detail</span><span class="tag">Brand</span></div></div>
+      <div class="m-item" data-c="race"><img src="img/rider-corner.jpg" alt="Rider cornering"><div class="m-cap"><span class="d d-s">The Line</span><span class="tag">Race Day</span></div></div>
+    </div>
+    <p class="note" style="margin-top:20px">Stock placeholders — replace with Danny's portfolio. Click any image for full-screen view; tagged items open a project layout.</p>
+  </div>
+</section>
+
+<section class="sec light" data-screen-label="Media Process">
+  <div class="wrap">
+    <div class="eyebrow rv">How it works</div>
+    <h2 class="d d-l rv d1" style="margin:22px 0 50px">From conversation<br>to final cut.</h2>
+    <div class="process">
+      <div class="rv"><span class="num">01</span><h4>Listen</h4><p class="body">We start with who you are and what you want people to feel.</p></div>
+      <div class="rv d1"><span class="num">02</span><h4>Plan</h4><p class="body">Shot list, schedule and deliverables mapped to your goals.</p></div>
+      <div class="rv d2"><span class="num">03</span><h4>Capture</h4><p class="body">On the track, in the shop, wherever the story lives.</p></div>
+      <div class="rv d3"><span class="num">04</span><h4>Deliver</h4><p class="body">Edited, graded and formatted for every platform you need.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="media-inquire" data-screen-label="Media Inquiry">
+  <div class="wrap inq">
+    <div>
+      <div class="eyebrow rv">Project inquiry</div>
+      <h2 class="d d-xl rv d1" style="margin:22px 0 26px">Let's tell<br>your story.</h2>
+      <p class="body rv d2">Tell Danny about your project. Every inquiry gets a personal response.</p>
+    </div>
+    <div class="form-box">
+      <form class="form" data-form>
+        <div class="f full"><label>What do you need?</label>
+          <div class="chips" data-multi>
+            <button type="button" class="chip">Photography</button><button type="button" class="chip">Video</button><button type="button" class="chip">Event coverage</button><button type="button" class="chip">Social content</button><button type="button" class="chip">Brand film</button><button type="button" class="chip">Ongoing partnership</button>
+          </div></div>
+        <div class="f"><label for="mi-n">Name</label><input id="mi-n" required placeholder="Your name"></div>
+        <div class="f"><label for="mi-e">Email</label><input id="mi-e" type="email" required placeholder="you@email.com"></div>
+        <div class="f"><label for="mi-o">Organization / Team</label><input id="mi-o" placeholder="Optional"></div>
+        <div class="f"><label for="mi-d">Event or shoot date</label><input id="mi-d" placeholder="Date or season"></div>
+        <div class="f full"><label for="mi-m">Tell us the story</label><textarea id="mi-m" placeholder="Who, what, where — and what you want people to feel."></textarea></div>
+        <div class="f full" style="flex-direction:row;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap"><span class="note">Secured form · response within a few business days</span><button class="btn btn-acc" type="submit">Send inquiry <i class="arr"></i></button></div>
+      </form>
+      <div class="form-ok"><div class="d d-l acc">Received.</div><p class="lede" style="margin-top:16px">Thanks — Danny will be in touch personally.</p></div>
+    </div>
+  </div>
+</section>

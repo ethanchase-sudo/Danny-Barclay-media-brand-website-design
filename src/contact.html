@@ -1,0 +1,86 @@
+<style>
+.ct-hero{padding:170px 0 70px}
+.ct-grid{display:grid;grid-template-columns:5fr 7fr;gap:clamp(40px,6vw,100px)}
+.ct-types{display:grid;gap:0;border-top:1px solid var(--line)}
+.ct-type{display:flex;justify-content:space-between;align-items:center;padding:18px 0;border-bottom:1px solid var(--line);cursor:pointer;font-family:var(--display);font-weight:700;text-transform:uppercase;font-size:22px;transition:color .2s,padding .3s var(--ease)}
+.ct-type:hover{color:var(--accent);padding-left:8px}
+.ct-type.on{color:var(--accent)}
+.ct-type i{font-style:normal;font-size:14px;color:var(--mute)}
+.ct-box{background:var(--ink-2);border:1px solid var(--line);padding:clamp(28px,4vw,56px)}
+.ct-extra{display:none;grid-column:1/-1;grid-template-columns:1fr 1fr;gap:26px 24px}
+.ct-extra.on{display:grid;animation:pageIn .5s var(--ease)}
+@media(max-width:900px){.ct-grid{grid-template-columns:1fr}.ct-extra{grid-template-columns:1fr}}
+.direct{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:50px}
+.direct>div{border-top:1px solid var(--line-2);padding-top:22px}
+.direct h4{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute);font-weight:600;margin-bottom:10px}
+@media(max-width:900px){.direct{grid-template-columns:1fr}}
+.ct-close{position:relative;overflow:hidden;min-height:70vh;display:flex;align-items:center}
+.ct-close img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.4)}
+.ct-close .wrap{position:relative;width:100%}
+</style>
+
+<section class="ct-hero" data-screen-label="Contact Hero">
+  <div class="wrap">
+    <div class="crumb">Danny Barclay Media <b>/</b> Contact &amp; Partnerships</div>
+    <h1 class="d d-xxl rv">Let's build<br>something <span class="serif it acc">real.</span></h1>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:20px" data-screen-label="Contact Form">
+  <div class="wrap ct-grid">
+    <div>
+      <p class="lede rv">Media, coaching, partnerships, the podcast or ministry — pick what you're reaching out about and Danny will get back to you personally.</p>
+      <div class="ct-types rv d1" style="margin-top:40px" id="ct-types">
+        <div class="ct-type on" data-t="media">Media production <i>01</i></div>
+        <div class="ct-type" data-t="athlete">Athlete &amp; team partnerships <i>02</i></div>
+        <div class="ct-type" data-t="brand">Brand sponsorships <i>03</i></div>
+        <div class="ct-type" data-t="business">Business collaborations <i>04</i></div>
+        <div class="ct-type" data-t="coaching">Mental performance coaching <i>05</i></div>
+        <div class="ct-type" data-t="podcast">Podcast guest <i>06</i></div>
+        <div class="ct-type" data-t="speaking">Speaking &amp; ministry <i>07</i></div>
+      </div>
+    </div>
+    <div class="ct-box form-box rv d2">
+      <form class="form" data-form>
+        <div class="f full"><label for="ct-cat">Inquiry type</label>
+          <select id="ct-cat">
+            <option value="media">Media production</option><option value="athlete">Athlete &amp; team partnerships</option><option value="brand">Brand sponsorships</option><option value="business">Business collaborations</option><option value="coaching">Mental performance coaching</option><option value="podcast">Podcast guest</option><option value="speaking">Speaking &amp; ministry</option>
+          </select></div>
+        <div class="f"><label for="ct-n">Name</label><input id="ct-n" required placeholder="Full name"></div>
+        <div class="f"><label for="ct-e">Email</label><input id="ct-e" type="email" required placeholder="you@email.com"></div>
+        <div class="f full"><label for="ct-o">Organization</label><input id="ct-o" placeholder="Team, brand, church or business"></div>
+        <div class="ct-extra on" data-x="media"><div class="f"><label>Project type</label><select><option>Photography</option><option>Video</option><option>Event coverage</option><option>Ongoing content</option></select></div><div class="f"><label>Date / timeline</label><input placeholder="When?"></div></div>
+        <div class="ct-extra" data-x="athlete"><div class="f"><label>Rider / team name</label><input placeholder="Name"></div><div class="f"><label>Class / series</label><input placeholder="e.g. 250B, Arenacross"></div></div>
+        <div class="ct-extra" data-x="brand"><div class="f"><label>Sponsorship focus</label><select><option>Podcast</option><option>Media content</option><option>Events</option><option>Open to ideas</option></select></div><div class="f"><label>Budget range</label><select><option>Prefer to discuss</option><option>Under $1k</option><option>$1k–5k</option><option>$5k+</option></select></div></div>
+        <div class="ct-extra" data-x="business"><div class="f"><label>Industry</label><input placeholder="Industry"></div><div class="f"><label>Website</label><input placeholder="https://"></div></div>
+        <div class="ct-extra" data-x="coaching"><div class="f"><label>Rider level</label><select><option>Youth</option><option>Amateur</option><option>Pro</option><option>Parent / team</option></select></div><div class="f"><label>Preferred format</label><select><option>Virtual</option><option>In person</option></select></div></div>
+        <div class="ct-extra" data-x="podcast"><div class="f"><label>Proposed guest</label><input placeholder="Yourself or someone else?"></div><div class="f"><label>Topic</label><input placeholder="What's the story?"></div></div>
+        <div class="ct-extra" data-x="speaking"><div class="f"><label>Event</label><input placeholder="Event / church name"></div><div class="f"><label>Date &amp; location</label><input placeholder="When &amp; where"></div></div>
+        <div class="f full"><label for="ct-m">Message</label><textarea id="ct-m" placeholder="Tell Danny what you have in mind."></textarea></div>
+        <div class="f full" style="flex-direction:row;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap"><span class="note">Protected by spam filtering · secure submission</span><button class="btn btn-acc" type="submit">Send message <i class="arr"></i></button></div>
+      </form>
+      <div class="form-ok"><div class="d d-l acc">Message sent.</div><p class="lede" style="margin-top:16px">Thanks for reaching out — Danny will reply personally.</p></div>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="direct">
+      <div class="rv"><h4>Social</h4><div class="socials">
+        <a class="soc" href="https://www.instagram.com/dannybarclaymedia/" target="_blank" rel="noopener">Instagram</a>
+        <a class="soc" href="https://www.tiktok.com/@dannybarclaymedia" target="_blank" rel="noopener">TikTok</a>
+      </div></div>
+      <div class="rv d1"><h4>Connect</h4><div class="socials">
+        <a class="soc" href="https://www.facebook.com/p/Danny-Barclay-Media-61552625183579/" target="_blank" rel="noopener">Facebook</a>
+        <a class="soc" href="https://www.linkedin.com/in/-danny-barclay/" target="_blank" rel="noopener">LinkedIn</a>
+      </div></div>
+      <div class="rv d2"><h4>Email</h4><p>hello@[domain-to-confirm]</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="ct-close" data-screen-label="Contact Close">
+  <img src="img/sunset-jump.jpg" alt="">
+  <div class="wrap">
+    <h2 class="d d-xxl rv">See you<br>at the <span class="acc">track.</span></h2>
+    <div class="rv d1" style="margin-top:36px"><a href="#contact" class="btn btn-acc" data-top>Start the conversation <i class="arr"></i></a></div>
+  </div>
+</section>

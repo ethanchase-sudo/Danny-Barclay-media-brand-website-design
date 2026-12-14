@@ -1,0 +1,163 @@
+<style>
+.co-hero{min-height:100vh;display:grid;grid-template-columns:1fr 1fr;background:var(--paper);color:var(--ink)}
+.co-hero .l{padding:170px var(--pad) 70px;display:flex;flex-direction:column;justify-content:space-between;gap:40px}
+.co-hero .r{position:relative;overflow:hidden}
+.co-hero .r img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.co-hero .crumb{color:#7a746c}
+.co-hero .r .badge{position:absolute;left:30px;bottom:30px;background:var(--ink);color:var(--paper);padding:20px 24px;max-width:300px}
+@media(max-width:900px){.co-hero{grid-template-columns:1fr}.co-hero .r{height:460px}}
+.phil{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,6vw,100px);align-items:start}
+.phil .big{font-family:var(--serif);font-size:clamp(30px,3vw,48px);line-height:1.15}
+.phil .big em{color:var(--accent)}
+@media(max-width:900px){.phil{grid-template-columns:1fr}}
+.who{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:56px}
+.who>div{background:var(--ink);padding:40px 32px;min-height:260px;display:flex;flex-direction:column;justify-content:space-between;transition:background .3s}
+.who>div:hover{background:var(--ink-2)}
+.who h4{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:34px;line-height:.95}
+.who p{color:var(--mute);font-size:15px;margin-top:14px}
+@media(max-width:900px){.who{grid-template-columns:1fr}}
+.areas{display:grid;grid-template-columns:repeat(12,1fr);gap:14px;margin-top:56px}
+.area{position:relative;overflow:hidden;min-height:300px;padding:30px;display:flex;flex-direction:column;justify-content:flex-end;background:var(--ink-2);border:1px solid var(--line)}
+.area img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.35;transition:opacity .5s,transform 1.4s var(--ease)}
+.area:hover img{opacity:.55;transform:scale(1.05)}
+.area>*:not(img){position:relative}
+.area h4{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:clamp(28px,2.6vw,40px);line-height:.95;margin:10px 0}
+.area p{color:#cfc9c1;font-size:15px;max-width:40ch}
+.a1{grid-column:span 7}.a2{grid-column:span 5}.a3{grid-column:span 4}.a4{grid-column:span 4}.a5{grid-column:span 4}.a6{grid-column:span 12;min-height:220px}
+@media(max-width:900px){.areas>div{grid-column:span 12!important}}
+.steps{position:relative;margin-top:60px}
+.step{display:grid;grid-template-columns:200px 1fr 1fr;gap:40px;padding:40px 0;border-top:1px solid rgba(13,12,11,.14);align-items:start}
+.step .sn{font-family:var(--display);font-weight:900;font-size:110px;line-height:.75;color:var(--accent)}
+.step h4{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:40px;line-height:.95}
+@media(max-width:900px){.step{grid-template-columns:1fr;gap:14px}.step .sn{font-size:70px}}
+.faq{border-top:1px solid var(--line);max-width:960px}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;padding:28px 0;display:flex;justify-content:space-between;gap:30px;font-family:var(--display);font-weight:700;text-transform:uppercase;font-size:clamp(22px,2vw,30px);line-height:1.05}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary i{flex-shrink:0;width:32px;height:32px;border:1px solid var(--line-2);position:relative;transition:transform .4s var(--ease),background .3s}
+.faq summary i::before,.faq summary i::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:1px;background:currentColor;translate:-50% -50%}
+.faq summary i::after{transform:rotate(90deg);transition:transform .3s}
+.faq details[open] summary i{background:var(--accent);border-color:var(--accent);color:#120c08}
+.faq details[open] summary i::after{transform:rotate(0)}
+.faq .a{padding:0 0 30px;color:#cfc9c1;max-width:68ch}
+.book{display:grid;grid-template-columns:5fr 7fr;gap:clamp(40px,6vw,100px)}
+.slots{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.slot{padding:14px 8px;border:1px solid rgba(13,12,11,.22);text-align:center;font-size:14px;transition:all .2s}
+.slot small{display:block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#7a746c}
+.slot.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}.slot.on small{color:var(--accent)}
+@media(max-width:900px){.book{grid-template-columns:1fr}.slots{grid-template-columns:repeat(2,1fr)}}
+</style>
+
+<section class="co-hero" data-screen-label="Coaching Hero">
+  <div class="l">
+    <div class="crumb">Danny Barclay Media <b>/</b> Mental Performance</div>
+    <div>
+      <h1 class="d d-xxl rv">Strong<br>mind.<br><span class="acc">Free</span><br>rider.</h1>
+      <p class="lede rv d1" style="margin-top:30px;color:#3d3a36">Clinically-informed mental performance coaching for motocross athletes who want to grow beyond physical performance.</p>
+    </div>
+    <div class="rv d2" style="display:flex;gap:12px;flex-wrap:wrap">
+      <a href="#coaching/areas" class="btn btn-ghost">Explore Coaching <i class="arr"></i></a>
+      <a href="#coaching/inquire" class="btn btn-acc">Inquire About Sessions <i class="arr"></i></a>
+    </div>
+  </div>
+  <div class="r img-rv rv"><img src="img/young-rider.jpg" alt="Young motocross rider in helmet">
+    <div class="badge"><div class="eyebrow plain" style="color:var(--accent)">Danny Barclay, MA, LCPA, IMHP</div><p style="margin-top:8px;font-size:15px">Clinically-trained mental coach</p></div>
+  </div>
+</section>
+
+<section class="sec" id="coaching-phil" data-screen-label="Coaching Philosophy">
+  <div class="wrap phil">
+    <div>
+      <div class="eyebrow rv">Philosophy</div>
+      <p class="big rv d1" style="margin-top:28px">Your results matter. But <em>you</em> are not your results.</p>
+    </div>
+    <div>
+      <p class="body rv d1" style="font-size:19px">Danny brings his clinical training as a therapist into the world he knows best — motocross. Coaching is built on the belief that the healthiest riders are often the most resilient ones: athletes who know who they are off the bike, can name what they're feeling under pressure, and have tools to respond rather than react.</p>
+      <p class="body rv d2" style="margin-top:20px">Sessions are practical and rider-focused, grounded in clinical understanding — and, for athletes who want it, open to faith as part of the conversation.</p>
+      <div class="rv d3" style="margin-top:30px;padding:24px;border:1px solid var(--line)">
+        <div class="eyebrow">Credentials</div>
+        <p style="margin-top:10px">MA · LCPA · IMHP <span class="mute">— as listed publicly by Danny. Full professional background to be supplied and verified by Danny.</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0" data-screen-label="Coaching Who">
+  <div class="wrap">
+    <div class="eyebrow rv">Who it's for</div>
+    <h2 class="d d-xl rv d1" style="margin-top:22px">For riders —<br>and the people around them.</h2>
+    <div class="who">
+      <div class="rv"><span class="num">01</span><div><h4>Amateur &amp; youth riders</h4><p>Building confidence, focus and healthy identity early in a rider's journey.</p></div></div>
+      <div class="rv d1"><span class="num">02</span><div><h4>Pro &amp; aspiring pro athletes</h4><p>Handling pressure, expectations, injury and the weight of a career on the line.</p></div></div>
+      <div class="rv d2"><span class="num">03</span><div><h4>Parents, teams &amp; coaches</h4><p>Communication and support strategies for the people in the rider's corner.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="coaching-areas" style="padding-top:0" data-screen-label="Coaching Areas">
+  <div class="wrap">
+    <div class="eyebrow rv">Areas of focus</div>
+    <div class="areas">
+      <div class="area a1 rv"><img src="img/helmet-full.jpg" alt=""><span class="num">01</span><h4>Athlete identity &amp; confidence</h4><p>Building a sense of self that doesn't rise and fall with every moto.</p></div>
+      <div class="area a2 rv d1"><img src="img/hero-mud.jpg" alt=""><span class="num">02</span><h4>Managing performance pressure</h4><p>Tools for the gate, the last lap and the weight of expectations.</p></div>
+      <div class="area a3 rv"><span class="num">03</span><h4>Mental preparation &amp; mindset</h4><p>Pre-race routines, focus and visualization.</p></div>
+      <div class="area a4 rv d1"><span class="num">04</span><h4>Communication &amp; personal development</h4><p>With parents, mechanics, teams and sponsors.</p></div>
+      <div class="area a5 rv d2"><span class="num">05</span><h4>Resilience &amp; potential</h4><p>Bouncing back from crashes, injuries and bad weekends.</p></div>
+      <div class="area a6 rv"><img src="img/sunset-jump.jpg" alt=""><span class="num">06</span><h4>Growth beyond competition</h4><p>Who you are when the racing stops — and building a life that holds up.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec light" data-screen-label="Coaching Process">
+  <div class="wrap">
+    <div class="eyebrow rv">The process</div>
+    <h2 class="d d-xl rv d1" style="margin-top:22px">How coaching works</h2>
+    <div class="steps">
+      <div class="step rv"><div class="sn">01</div><h4>Intro call</h4><p class="body">A free, no-pressure conversation to understand where you are and whether coaching is the right fit.</p></div>
+      <div class="step rv"><div class="sn">02</div><h4>Assessment</h4><p class="body">We map your goals, stressors, strengths and what's getting in the way — on and off the bike.</p></div>
+      <div class="step rv"><div class="sn">03</div><h4>Sessions</h4><p class="body">Regular one-on-one sessions, in person or virtual, with practical tools between them.</p></div>
+      <div class="step rv"><div class="sn">04</div><h4>Race-ready</h4><p class="body">Routines and reflection you can take to the track — and keep long after the season ends.</p></div>
+    </div>
+    <p class="note" style="margin-top:24px">Process shown as a draft structure — confirm format, session length and pricing with Danny.</p>
+  </div>
+</section>
+
+<section class="sec" data-screen-label="Coaching FAQ">
+  <div class="wrap">
+    <div class="eyebrow rv">FAQ</div>
+    <h2 class="d d-xl rv d1" style="margin:22px 0 50px">Questions riders ask.</h2>
+    <div class="faq rv d2">
+      <details open><summary>Is this therapy?<i></i></summary><div class="a">Danny is clinically trained, which shapes how he coaches. Mental performance coaching focuses on performance, mindset and personal growth. If clinical support is a better fit, Danny will talk openly with you about appropriate next steps.</div></details>
+      <details><summary>Do I need to be a pro?<i></i></summary><div class="a">No. Coaching is for riders at every level — youth, amateur, aspiring pro and professional — as well as parents and teams.</div></details>
+      <details><summary>Are sessions in person or virtual?<i></i></summary><div class="a">Format options will be confirmed by Danny. The booking form below lets you share your preference.</div></details>
+      <details><summary>Is faith part of coaching?<i></i></summary><div class="a">Only if you want it to be. Danny's faith is central to his life and mission, and he welcomes that conversation for athletes who are interested — but it's never a requirement.</div></details>
+      <details><summary>How do parents get involved?<i></i></summary><div class="a">For youth riders, parents are part of the conversation from the intro call onward, with clear communication about goals and progress.</div></details>
+    </div>
+  </div>
+</section>
+
+<section class="sec warm" id="coaching-inquire" data-screen-label="Coaching Booking">
+  <div class="wrap book">
+    <div>
+      <div class="eyebrow rv">Book</div>
+      <h2 class="d d-xl rv d1" style="margin:22px 0 24px">Inquire about sessions.</h2>
+      <p class="body rv d2">Start with a free intro call. Pick a time that works and Danny will confirm personally.</p>
+      <p class="cms rv d3" style="margin-top:30px">Booking calendar — connects to scheduling tool</p>
+    </div>
+    <div class="form-box">
+      <form class="form" data-form>
+        <div class="f"><label for="co-n">Rider name</label><input id="co-n" required placeholder="Full name"></div>
+        <div class="f"><label for="co-e">Email</label><input id="co-e" type="email" required placeholder="you@email.com"></div>
+        <div class="f"><label for="co-a">Rider age / level</label><select id="co-a"><option>Youth</option><option>Amateur</option><option>Aspiring pro</option><option>Professional</option><option>Parent / team</option></select></div>
+        <div class="f"><label for="co-f">Preferred format</label><select id="co-f"><option>Virtual</option><option>In person</option><option>No preference</option></select></div>
+        <div class="f full"><label>Intro call — choose a slot</label>
+          <div class="slots" data-single>
+            <button type="button" class="slot"><small>Mon</small>10:00 AM</button><button type="button" class="slot"><small>Tue</small>2:00 PM</button><button type="button" class="slot"><small>Wed</small>11:30 AM</button><button type="button" class="slot"><small>Thu</small>4:00 PM</button>
+          </div></div>
+        <div class="f full"><label for="co-m">What would you like to work on?</label><textarea id="co-m" placeholder="Pressure, confidence, coming back from injury…"></textarea></div>
+        <div class="f full" style="flex-direction:row;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap"><span class="note" style="color:#7b7166">Confidential · secured form</span><button class="btn btn-acc" type="submit">Request intro call <i class="arr"></i></button></div>
+      </form>
+      <div class="form-ok"><div class="d d-l acc">Request sent.</div><p class="lede" style="margin-top:16px;color:#1c1916">Danny will confirm your intro call by email.</p></div>
+    </div>
+  </div>
+</section>
